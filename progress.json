@@ -1,0 +1,319 @@
+{
+ "title": "AgenticLMS: roadmap and progress",
+ "start": "2026-11-24",
+ "roadmap": {
+  "Done": [
+   {
+    "text": "Accounts: sign-up, sign-in, password reset and first-time setup"
+   },
+   {
+    "text": "Course journey: browse, enroll, lessons, knowledge checks, exercises and results"
+   },
+   {
+    "text": "Notifications and help answers"
+   },
+   {
+    "text": "Certification path and booking a live training session"
+   },
+   {
+    "text": "Old app removed; test site running in the cloud"
+   }
+  ],
+  "Now": [
+   {
+    "text": "Final checks and sign-off of the foundations, accounts and course journey"
+   }
+  ],
+  "Next": [
+   {
+    "text": "Certification: attendance, assessment and certificates, once we know how live courses will work"
+   },
+   {
+    "text": "Production environment, domain and email for go-live"
+   }
+  ],
+  "Later": [
+   {
+    "text": "Payments, as an optional step"
+   },
+   {
+    "text": "More languages, single sign-on and digital credentials"
+   },
+   {
+    "text": "Audio and video courses; course import from Word and Excel"
+   },
+   {
+    "text": "Email, SMS and WhatsApp messages"
+   }
+  ],
+  "On hold": [
+   {
+    "text": "Courses with several live sessions: waiting for a team decision"
+   },
+   {
+    "text": "Admin and course authoring screens: waiting for designs"
+   },
+   {
+    "text": "Community, course reviews and support requests"
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "date": "2026-12-03",
+   "text": "Payment is optional in a certification and will be built last."
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Learners get notifications for a verified account, a new enrollment and a completed course first. Other kinds follow later."
+  },
+  {
+   "date": "2026-12-03",
+   "text": "The learner app aims for the WCAG 2.1 AA accessibility standard."
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Only learners who completed a course may review it, once reviews are built."
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Learners can choose \"Not now\" for certification and continue later."
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Each academy chooses its own brand picture and course cover colors. Icons are the same for everyone."
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Learners stay on the course version they started when a new version is published."
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Each academy has its own texts. They are stored as data, not in the code."
+  },
+  {
+   "date": "2026-12-02",
+   "text": "The course journey is signed off with a sample course. Publishing by an admin is checked later."
+  },
+  {
+   "date": "2026-12-01",
+   "text": "Admin and authoring screens wait for their designs."
+  },
+  {
+   "date": "2026-11-26",
+   "text": "The old app was not live, so old screens are removed instead of kept alongside the new ones."
+  },
+  {
+   "date": "2026-11-26",
+   "text": "Course authoring moves to the same technology (React) as the learner app."
+  }
+ ],
+ "open": [
+  {
+   "text": "How should courses with several live sessions work: groups, timetable and missed sessions?"
+  },
+  {
+   "text": "Community: build it into the app or use an existing forum?"
+  },
+  {
+   "text": "Which tool handles support requests?"
+  },
+  {
+   "text": "Which kind of digital certificate does the first release need?"
+  }
+ ],
+ "teams": {
+  "Designer": [
+   {
+    "text": "Designs do not cover groups of learners taking a course together (batches). Some pages will change, so the page-by-page check waits for that decision."
+   },
+   {
+    "text": "Design the admin and authoring screens."
+   },
+   {
+    "text": "Confirm the short texts we wrote where the design had none."
+   },
+   {
+    "text": "Draw how learners hand in a PDF for a practice exercise."
+   },
+   {
+    "text": "Supply the list of roles for the sign-up page."
+   },
+   {
+    "text": "Draw the progress graph for phones."
+   }
+  ],
+  "Product and course team": [
+   {
+    "text": "Decide how longer courses with live sessions are taught."
+   },
+   {
+    "text": "Decide who runs training sessions and with which meeting tool."
+   },
+   {
+    "text": "Have native speakers review the translations."
+   },
+   {
+    "text": "Test the learner pages with a screen reader and at 200% zoom."
+   }
+  ],
+  "Infrastructure": [
+   {
+    "text": "Set up the production environment."
+   },
+   {
+    "text": "Choose a domain and set up email sending."
+   },
+   {
+    "text": "Choose how daily jobs run, so that training reminders can be sent."
+   },
+   {
+    "text": "Test the app with many learners online at once, before the pilot."
+   }
+  ],
+  "Business": [
+   {
+    "text": "Choose the payment provider, which may differ per academy."
+   },
+   {
+    "text": "Agree what the first pilot covers: course type, language and single sign-on."
+   },
+   {
+    "text": "Choose the providers for SMS and WhatsApp messages."
+   }
+  ]
+ },
+ "timeline": [
+  [
+   "24–27 Nov",
+   "Planning",
+   "Requirements, designs, database and order of work"
+  ],
+  [
+   "28–30 Nov",
+   "Foundations",
+   "New code structure and automatic checks"
+  ],
+  [
+   "1 Dec",
+   "Accounts",
+   "Sign-up, sign-in and first-time setup"
+  ],
+  [
+   "2 Dec",
+   "Course journey",
+   "Lessons, knowledge checks, exercises, results"
+  ],
+  [
+   "3 Dec",
+   "Certification begins",
+   "Dashboard, notifications, training booking; cloud test site live"
+  ]
+ ],
+ "helped": [
+  [
+   "Strong Figma designs",
+   "Exact measurements for every page, so agents did not have to guess."
+  ],
+  [
+   "A plan approved before each feature",
+   "Decisions came first, then the code."
+  ],
+  [
+   "Automated tests",
+   "Run before every change to the app is merged."
+  ]
+ ],
+ "updated": "2026-12-03",
+ "pull_requests": {
+  "days": {
+   "2026-11-24": 2,
+   "2026-11-25": 0,
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 3,
+   "2026-11-29": 0,
+   "2026-11-30": 4,
+   "2026-12-01": 9,
+   "2026-12-02": 25,
+   "2026-12-03": 27
+  }
+ },
+ "milestones": [
+  [
+   "Foundations",
+   7,
+   7
+  ],
+  [
+   "Accounts",
+   5,
+   5
+  ],
+  [
+   "Course journey",
+   14,
+   14
+  ],
+  [
+   "Engagement",
+   2,
+   5
+  ],
+  [
+   "Certification",
+   3,
+   11
+  ],
+  [
+   "Admin and Studio",
+   0,
+   17
+  ],
+  [
+   "Go-live",
+   0,
+   2
+  ],
+  [
+   "Later features",
+   0,
+   9
+  ]
+ ],
+ "cloud": [
+  6,
+  8
+ ],
+ "ai_usage": {
+  "tokens": 3560947898,
+  "usd": 1108
+ },
+ "messages": {
+  "days": {
+   "2026-11-24": 92,
+   "2026-11-25": 33,
+   "2026-11-26": 52,
+   "2026-11-27": 0,
+   "2026-11-28": 128,
+   "2026-11-29": 0,
+   "2026-11-30": 148,
+   "2026-12-01": 245,
+   "2026-12-02": 269,
+   "2026-12-03": 244
+  },
+  "instructions": 652,
+  "questions": 318,
+  "approvals": 241,
+  "hours": [
+   40,
+   48
+  ]
+ },
+ "agents": 90,
+ "code": {
+  "tests": 1870,
+  "added": 169412,
+  "removed": 217939
+ }
+}
