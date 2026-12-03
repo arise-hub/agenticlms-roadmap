@@ -4,24 +4,42 @@
  "roadmap": {
   "Done": [
    {
+    "text": "New app foundations: code structure, database, and academies kept separate"
+   },
+   {
+    "text": "CI/CD: automatic checks on every change, and one-step releases to the test site"
+   },
+   {
+    "text": "Cloud test site, built with Terraform, with sample courses"
+   },
+   {
     "text": "Accounts: sign-up, sign-in, password reset and first-time setup"
    },
    {
     "text": "Course journey: browse, enroll, lessons, knowledge checks, exercises and results"
    },
    {
+    "text": "Dashboard, profile and learning progress"
+   },
+   {
+    "text": "Course versions, and each academy's own texts"
+   },
+   {
     "text": "Notifications and help answers"
    },
    {
     "text": "Certification path and booking a live training session"
-   },
-   {
-    "text": "Old app removed; test site running in the cloud"
    }
   ],
   "Now": [
    {
     "text": "Final checks and sign-off of the foundations, accounts and course journey"
+   },
+   {
+    "text": "Removing the last parts of the old app"
+   },
+   {
+    "text": "Getting releases ready for go-live"
    }
   ],
   "Next": [
@@ -29,7 +47,7 @@
     "text": "Certification: attendance, assessment and certificates, once we know how live courses will work"
    },
    {
-    "text": "Production environment, domain and email for go-live"
+    "text": "Production site and monitoring with Terraform, plus a domain and email"
    }
   ],
   "Later": [
@@ -37,10 +55,16 @@
     "text": "Payments, as an optional step"
    },
    {
-    "text": "More languages, single sign-on and digital credentials"
+    "text": "More languages, with audio tracks to switch between"
    },
    {
-    "text": "Audio and video courses; course import from Word and Excel"
+    "text": "Single sign-on and digital credentials"
+   },
+   {
+    "text": "Audio and video courses"
+   },
+   {
+    "text": "Course import from Word, Excel and PowerPoint"
    },
    {
     "text": "Email, SMS and WhatsApp messages"
@@ -48,10 +72,13 @@
   ],
   "On hold": [
    {
-    "text": "Courses with several live sessions: waiting for a team decision"
+    "text": "Courses that run in batches, with several live sessions: waiting for a team decision"
    },
    {
-    "text": "Admin and course authoring screens: waiting for designs"
+    "text": "Admin screens for courses, users, branding and reports: waiting for designs"
+   },
+   {
+    "text": "Studio for creating slides, narration, videos and live sessions: waiting for designs"
    },
    {
     "text": "Community, course reviews and support requests"
@@ -300,10 +327,10 @@
    "2026-11-30": 148,
    "2026-12-01": 245,
    "2026-12-02": 269,
-   "2026-12-03": 251
+   "2026-12-03": 253
   },
-  "instructions": 654,
-  "questions": 321,
+  "instructions": 655,
+  "questions": 322,
   "approvals": 243,
   "hours": [
    40,
