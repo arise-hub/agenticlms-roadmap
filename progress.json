@@ -33,6 +33,9 @@
   ],
   "Now": [
    {
+    "text": "Creating and setting up new academies, each with its own courses"
+   },
+   {
     "text": "Final checks and sign-off of the foundations, accounts and course journey"
    },
    {
@@ -86,6 +89,14 @@
   ]
  },
  "decisions": [
+  {
+   "date": "2026-12-05",
+   "text": "Academies never share courses or texts. Each one has its own."
+  },
+  {
+   "date": "2026-12-05",
+   "text": "The screens for creating academies are built now, before their designs."
+  },
   {
    "date": "2026-12-03",
    "text": "Payment is optional in a certification and will be built last."
@@ -251,7 +262,7 @@
    "Run before every change to the app is merged."
   ]
  ],
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "pull_requests": {
   "days": {
    "2026-11-24": 2,
@@ -264,7 +275,8 @@
    "2026-12-01": 9,
    "2026-12-02": 25,
    "2026-12-03": 27,
-   "2026-12-04": 1
+   "2026-12-04": 3,
+   "2026-12-05": 2
   }
  },
  "milestones": [
@@ -314,8 +326,8 @@
   8
  ],
  "ai_usage": {
-  "tokens": 3627068185,
-  "usd": 1140
+  "tokens": 3708913559,
+  "usd": 1335
  },
  "messages": {
   "days": {
@@ -329,20 +341,21 @@
    "2026-12-01": 245,
    "2026-12-02": 269,
    "2026-12-03": 264,
-   "2026-12-04": 33
+   "2026-12-04": 64,
+   "2026-12-05": 24
   },
-  "instructions": 675,
-  "questions": 335,
-  "approvals": 254,
+  "instructions": 707,
+  "questions": 349,
+  "approvals": 263,
   "hours": [
-   41,
-   50
+   43,
+   52
   ]
  },
- "agents": 91,
+ "agents": 105,
  "code": {
   "tests": 1880,
-  "added": 169437,
-  "removed": 217939
+  "added": 169690,
+  "removed": 218016
  }
 }
