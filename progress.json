@@ -29,6 +29,9 @@
    },
    {
     "text": "Certification path and booking a live training session"
+   },
+   {
+    "text": "Super admin app: create academies and set up their logos, texts, languages and courses"
    }
   ],
   "Now": [
@@ -85,6 +88,9 @@
    },
    {
     "text": "Community, course reviews and support requests"
+   },
+   {
+    "text": "Several academies on the test site, and email from each academy's own domain: waiting for the email domains"
    }
   ]
  },
@@ -263,7 +269,7 @@
   ]
  ],
  "updated": "2026-12-05",
- "updated_time": "10:09",
+ "updated_time": "10:39",
  "pull_requests": {
   "days": {
    "2026-11-24": 2,
@@ -277,7 +283,7 @@
    "2026-12-02": 25,
    "2026-12-03": 27,
    "2026-12-04": 3,
-   "2026-12-05": 12
+   "2026-12-05": 13
   }
  },
  "milestones": [
@@ -308,8 +314,8 @@
   ],
   [
    "Admin and Studio",
-   0,
-   17
+   11,
+   31
   ],
   [
    "Go-live",
@@ -327,8 +333,8 @@
   8
  ],
  "ai_usage": {
-  "tokens": 3767931454,
-  "usd": 1357
+  "tokens": 3884932016,
+  "usd": 1410
  },
  "messages": {
   "days": {
@@ -343,20 +349,20 @@
    "2026-12-02": 269,
    "2026-12-03": 264,
    "2026-12-04": 64,
-   "2026-12-05": 54
+   "2026-12-05": 61
   },
-  "instructions": 726,
-  "questions": 354,
-  "approvals": 269,
+  "instructions": 730,
+  "questions": 356,
+  "approvals": 270,
   "hours": [
    44,
    54
   ]
  },
- "agents": 114,
+ "agents": 115,
  "code": {
-  "tests": 2290,
-  "added": 185812,
-  "removed": 220407
+  "tests": 2350,
+  "added": 185966,
+  "removed": 220447
  }
 }
