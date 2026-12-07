@@ -39,6 +39,9 @@
     "text": "Creating and setting up new academies, each with its own courses"
    },
    {
+    "text": "Each academy sends email through its own mail server; extra features can be switched on per academy"
+   },
+   {
     "text": "Final checks and sign-off of the foundations, accounts and course journey"
    },
    {
@@ -49,6 +52,9 @@
    }
   ],
   "Next": [
+   {
+    "text": "Screens for an academy's email setup and its feature switches, and a Playground menu item for learners"
+   },
    {
     "text": "Certification: attendance, assessment and certificates, once we know how live courses will work"
    },
@@ -90,7 +96,7 @@
     "text": "Community, course reviews and support requests"
    },
    {
-    "text": "Several academies on the test site, and email from each academy's own domain: waiting for the email domains"
+    "text": "Several academies on the test site: waiting for each academy's email details"
    }
   ]
  },
@@ -268,8 +274,8 @@
    "Run before every change to the app is merged."
   ]
  ],
- "updated": "2026-12-05",
- "updated_time": "10:39",
+ "updated": "2026-12-07",
+ "updated_time": "08:41",
  "pull_requests": {
   "days": {
    "2026-11-24": 2,
@@ -283,7 +289,9 @@
    "2026-12-02": 25,
    "2026-12-03": 27,
    "2026-12-04": 3,
-   "2026-12-05": 13
+   "2026-12-05": 13,
+   "2026-12-06": 0,
+   "2026-12-07": 1
   }
  },
  "milestones": [
@@ -314,8 +322,8 @@
   ],
   [
    "Admin and Studio",
-   11,
-   31
+   12,
+   34
   ],
   [
    "Go-live",
@@ -333,8 +341,8 @@
   8
  ],
  "ai_usage": {
-  "tokens": 3884932016,
-  "usd": 1410
+  "tokens": 4145998134,
+  "usd": 1525
  },
  "messages": {
   "days": {
@@ -349,20 +357,22 @@
    "2026-12-02": 269,
    "2026-12-03": 264,
    "2026-12-04": 64,
-   "2026-12-05": 61
+   "2026-12-05": 62,
+   "2026-12-06": 155,
+   "2026-12-07": 36
   },
-  "instructions": 730,
-  "questions": 356,
-  "approvals": 270,
+  "instructions": 849,
+  "questions": 409,
+  "approvals": 290,
   "hours": [
-   44,
-   54
+   50,
+   60
   ]
  },
- "agents": 115,
+ "agents": 148,
  "code": {
-  "tests": 2350,
-  "added": 185966,
-  "removed": 220447
+  "tests": 2380,
+  "added": 186742,
+  "removed": 220472
  }
 }
