@@ -31,7 +31,13 @@
     "text": "Certification path and booking a live training session"
    },
    {
-    "text": "Super admin app: create academies and set up their logos, texts, languages and courses"
+    "text": "Super admin app: create academies and set up their logos, texts, languages and courses, and switch extra features on or off per academy, such as a Playground for learners"
+   },
+   {
+    "text": "Each academy sends email through its own mail server, set up on its own Email page"
+   },
+   {
+    "text": "The old app is removed, together with the software only it used"
    }
   ],
   "Now": [
@@ -39,22 +45,13 @@
     "text": "Creating and setting up new academies, each with its own courses"
    },
    {
-    "text": "Each academy sends email through its own mail server; extra features can be switched on per academy"
-   },
-   {
     "text": "Final checks and sign-off of the foundations, accounts and course journey"
-   },
-   {
-    "text": "Removing the last parts of the old app"
    },
    {
     "text": "Getting releases ready for go-live"
    }
   ],
   "Next": [
-   {
-    "text": "Screens for an academy's email setup and its feature switches, and a Playground menu item for learners"
-   },
    {
     "text": "Certification: attendance, assessment and certificates, once we know how live courses will work"
    },
@@ -275,7 +272,7 @@
   ]
  ],
  "updated": "2026-12-07",
- "updated_time": "08:41",
+ "updated_time": "10:20",
  "pull_requests": {
   "days": {
    "2026-11-24": 2,
@@ -291,7 +288,7 @@
    "2026-12-04": 3,
    "2026-12-05": 13,
    "2026-12-06": 0,
-   "2026-12-07": 1
+   "2026-12-07": 7
   }
  },
  "milestones": [
@@ -322,12 +319,12 @@
   ],
   [
    "Admin and Studio",
-   12,
+   16,
    34
   ],
   [
    "Go-live",
-   0,
+   1,
    2
   ],
   [
@@ -341,8 +338,8 @@
   8
  ],
  "ai_usage": {
-  "tokens": 4145998134,
-  "usd": 1525
+  "tokens": 4326055537,
+  "usd": 1594
  },
  "messages": {
   "days": {
@@ -359,20 +356,20 @@
    "2026-12-04": 64,
    "2026-12-05": 62,
    "2026-12-06": 155,
-   "2026-12-07": 36
+   "2026-12-07": 65
   },
-  "instructions": 849,
-  "questions": 409,
-  "approvals": 290,
+  "instructions": 868,
+  "questions": 413,
+  "approvals": 296,
   "hours": [
-   50,
-   60
+   51,
+   61
   ]
  },
- "agents": 148,
+ "agents": 173,
  "code": {
   "tests": 2380,
-  "added": 186742,
-  "removed": 220472
+  "added": 191771,
+  "removed": 222313
  }
 }
