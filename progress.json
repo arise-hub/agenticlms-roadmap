@@ -37,6 +37,9 @@
     "text": "Each academy sends email through its own mail server, set up on its own Email page"
    },
    {
+    "text": "Admin roles: an owner, platform admins who run every academy, and academy admins who run only their own academies"
+   },
+   {
     "text": "The old app is removed, together with the software only it used"
    }
   ],
@@ -271,8 +274,8 @@
    "Run before every change to the app is merged."
   ]
  ],
- "updated": "2026-12-07",
- "updated_time": "10:20",
+ "updated": "2026-12-08",
+ "updated_time": "12:41",
  "pull_requests": {
   "days": {
    "2026-11-24": 2,
@@ -288,7 +291,8 @@
    "2026-12-04": 3,
    "2026-12-05": 13,
    "2026-12-06": 0,
-   "2026-12-07": 7
+   "2026-12-07": 9,
+   "2026-12-08": 1
   }
  },
  "milestones": [
@@ -319,13 +323,13 @@
   ],
   [
    "Admin and Studio",
-   16,
-   34
+   17,
+   35
   ],
   [
    "Go-live",
-   1,
-   2
+   2,
+   3
   ],
   [
    "Later features",
@@ -338,8 +342,8 @@
   8
  ],
  "ai_usage": {
-  "tokens": 4326055537,
-  "usd": 1594
+  "tokens": 4718760926,
+  "usd": 1756
  },
  "messages": {
   "days": {
@@ -356,20 +360,21 @@
    "2026-12-04": 64,
    "2026-12-05": 62,
    "2026-12-06": 155,
-   "2026-12-07": 65
+   "2026-12-07": 205,
+   "2026-12-08": 105
   },
-  "instructions": 868,
-  "questions": 413,
-  "approvals": 296,
+  "instructions": 1014,
+  "questions": 472,
+  "approvals": 336,
   "hours": [
-   51,
-   61
+   58,
+   70
   ]
  },
- "agents": 173,
+ "agents": 192,
  "code": {
   "tests": 2380,
-  "added": 191771,
-  "removed": 222313
+  "added": 204185,
+  "removed": 222903
  }
 }
