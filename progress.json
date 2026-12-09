@@ -4,6 +4,9 @@
  "roadmap": {
   "Done": [
    {
+    "text": "Admin portal: roles for academy staff and trainers; building courses with video, document and caption uploads and a learner preview; training slots with several live sessions, attendance and enrolment; learners booking slots, with a waiting list"
+   },
+   {
     "text": "New app foundations: code structure, database, and academies kept separate"
    },
    {
@@ -83,9 +86,6 @@
    }
   ],
   "On hold": [
-   {
-    "text": "Courses that run in batches, with several live sessions: waiting for a team decision"
-   },
    {
     "text": "Admin screens for courses, users, branding and reports: waiting for designs"
    },
@@ -274,8 +274,8 @@
    "Run before every change to the app is merged."
   ]
  ],
- "updated": "2026-12-08",
- "updated_time": "12:41",
+ "updated": "2026-12-09",
+ "updated_time": "21:16",
  "pull_requests": {
   "days": {
    "2026-11-24": 2,
@@ -292,7 +292,8 @@
    "2026-12-05": 13,
    "2026-12-06": 0,
    "2026-12-07": 9,
-   "2026-12-08": 1
+   "2026-12-08": 5,
+   "2026-12-09": 14
   }
  },
  "milestones": [
@@ -323,8 +324,8 @@
   ],
   [
    "Admin and Studio",
-   17,
-   35
+   31,
+   49
   ],
   [
    "Go-live",
@@ -338,12 +339,12 @@
   ]
  ],
  "cloud": [
-  6,
-  8
+  7,
+  9
  ],
  "ai_usage": {
-  "tokens": 4718760926,
-  "usd": 1756
+  "tokens": 5644068892,
+  "usd": 2119
  },
  "messages": {
   "days": {
@@ -361,20 +362,21 @@
    "2026-12-05": 62,
    "2026-12-06": 155,
    "2026-12-07": 205,
-   "2026-12-08": 105
+   "2026-12-08": 240,
+   "2026-12-09": 79
   },
-  "instructions": 1014,
-  "questions": 472,
-  "approvals": 336,
+  "instructions": 1134,
+  "questions": 524,
+  "approvals": 378,
   "hours": [
-   58,
-   70
+   65,
+   78
   ]
  },
- "agents": 192,
+ "agents": 242,
  "code": {
   "tests": 2380,
-  "added": 204185,
-  "removed": 222903
+  "added": 273167,
+  "removed": 228793
  }
 }
