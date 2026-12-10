@@ -44,9 +44,18 @@
    },
    {
     "text": "The old app is removed, together with the software only it used"
+   },
+   {
+    "text": "Three rounds of fixes after a full test of every learner and admin journey, checked against the designs"
+   },
+   {
+    "text": "Staff can draft courses from their own AI assistant, and preview presentations, readings and knowledge checks before a course goes live"
    }
   ],
   "Now": [
+   {
+    "text": "The test site runs the latest version, and its first academy is being set up with working email"
+   },
    {
     "text": "Creating and setting up new academies, each with its own courses"
    },
@@ -96,11 +105,27 @@
     "text": "Community, course reviews and support requests"
    },
    {
-    "text": "Several academies on the test site: waiting for each academy's email details"
+    "text": "Several academies on the test site: the first one sends email; the others wait for their email details"
    }
   ]
  },
  "decisions": [
+  {
+   "date": "2026-12-10",
+   "text": "Staff AI assistants only create draft courses. A person checks each course and makes it live."
+  },
+  {
+   "date": "2026-12-10",
+   "text": "The test site sends learner email through a mail service on its own address. Developers' computers only use a test inbox."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Live training runs in groups of learners with several sessions, and attendance is taken per session."
+  },
+  {
+   "date": "2026-12-07",
+   "text": "The test site holds no data worth keeping, so it can be reset to an empty database when needed."
+  },
   {
    "date": "2026-12-05",
    "text": "Academies never share courses or texts. Each one has its own."
@@ -160,9 +185,6 @@
  ],
  "open": [
   {
-   "text": "How should courses with several live sessions work: groups, timetable and missed sessions?"
-  },
-  {
    "text": "Community: build it into the app or use an existing forum?"
   },
   {
@@ -195,12 +217,6 @@
   ],
   "Product and course team": [
    {
-    "text": "Decide how longer courses with live sessions are taught."
-   },
-   {
-    "text": "Decide who runs training sessions and with which meeting tool."
-   },
-   {
     "text": "Have native speakers review the translations."
    },
    {
@@ -212,7 +228,7 @@
     "text": "Set up the production environment."
    },
    {
-    "text": "Choose a domain and set up email sending."
+    "text": "Choose the site's own web address. Email sending already works on the test site."
    },
    {
     "text": "Choose how daily jobs run, so that training reminders can be sent."
@@ -258,6 +274,21 @@
    "3 Dec",
    "Certification begins",
    "Dashboard, notifications, training booking; cloud test site live"
+  ],
+  [
+   "4–7 Dec",
+   "Academies",
+   "Super admin app, academy setup, admin roles, each academy's own email"
+  ],
+  [
+   "8–9 Dec",
+   "Admin portal",
+   "Staff roles, courses with uploads, training groups with sessions and attendance"
+  ],
+  [
+   "10 Dec",
+   "Fixes and test site",
+   "Three rounds of fixes, AI course drafts, test site refreshed with working email"
   ]
  ],
  "helped": [
@@ -275,7 +306,7 @@
   ]
  ],
  "updated": "2026-12-10",
- "updated_time": "19:15",
+ "updated_time": "19:23",
  "pull_requests": {
   "days": {
    "2026-11-24": 2,
@@ -365,10 +396,10 @@
    "2026-12-07": 205,
    "2026-12-08": 240,
    "2026-12-09": 82,
-   "2026-12-10": 204
+   "2026-12-10": 211
   },
-  "instructions": 1258,
-  "questions": 581,
+  "instructions": 1264,
+  "questions": 582,
   "approvals": 404,
   "hours": [
    71,
