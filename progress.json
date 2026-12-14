@@ -7,13 +7,16 @@
     "text": "Payments, recorded by hand for now: learners send their payment details and proof, staff approve or reject them, with import, export and each learner's payment history"
    },
    {
-    "text": "Training batches for staff: drafts and publishing, closing and reopening booking, changing or cancelling sessions, the waiting list, and screens for batches, sessions and bookings"
+    "text": "Training batches for staff: drafts and publishing, closing and reopening booking, changing or cancelling sessions, moving a learner to another batch, the waiting list, and screens for batches, sessions and bookings"
    },
    {
     "text": "Learners for staff: where each learner is in a course, learner profiles, blocking and archiving accounts, invitations by email or file, progress figures and exports"
    },
    {
-    "text": "Admin portal: roles for academy staff and trainers; building courses with video, document and caption uploads and a learner preview; training slots with several live sessions, attendance and enrolment; learners booking slots, with a waiting list"
+    "text": "Admin portal: building courses with video, document and caption uploads and a learner preview; making a course live, with later changes kept as a draft until they go live; live training with several sessions, attendance, and learners booking a place or joining a waiting list"
+   },
+   {
+    "text": "For learners: a support form that emails the academy, a link to the academy's own community, asking to book training again after a missed session, and the reason behind each knowledge check answer"
    },
    {
     "text": "New app foundations: code structure, database, and academies kept separate"
@@ -49,13 +52,13 @@
     "text": "Each academy sends email through its own mail server, set up on its own Email page"
    },
    {
-    "text": "Admin roles: an owner, platform admins who run every academy, and academy admins who run only their own academies"
+    "text": "Admin roles: an owner, platform admins who run every academy, academy admins who run only their own academies, and the trainers they add"
    },
    {
     "text": "The old app is removed, together with the software only it used"
    },
    {
-    "text": "Three rounds of fixes after a full test of every learner and admin journey, checked against the designs"
+    "text": "Full test runs of every learner and staff journey, on desktop and phone and checked against the designs, each followed by a round of fixes"
    },
    {
     "text": "Staff can draft courses from their own AI assistant, and preview presentations, readings and knowledge checks before a course goes live"
@@ -63,24 +66,15 @@
   ],
   "Now": [
    {
-    "text": "The test site runs the latest version, and its first academy is being set up with working email"
-   },
-   {
-    "text": "Creating and setting up new academies, each with its own courses"
-   },
-   {
-    "text": "Final checks and sign-off of the foundations, accounts and course journey"
-   },
-   {
-    "text": "Getting releases ready for go-live"
+    "text": "Certification: the full path page, confirming attendance, assessments, and certificates with a number and a PDF"
    }
   ],
   "Next": [
    {
-    "text": "Certification: attendance, assessment and certificates, once we know how live courses will work"
+    "text": "An academy settings page: how learners pay, how long a payment may wait for approval, and how long an invitation stays valid"
    },
    {
-    "text": "Production site and monitoring with Terraform, plus a domain and email"
+    "text": "Production site, monitoring and go-live releases, built with Terraform"
    }
   ],
   "Later": [
@@ -94,31 +88,54 @@
     "text": "Single sign-on and digital credentials"
    },
    {
-    "text": "Audio and video courses"
+    "text": "Audio-only courses. Video lessons with captions already work."
    },
    {
     "text": "Course import from Word, Excel and PowerPoint"
    },
    {
-    "text": "Email, SMS and WhatsApp messages"
+    "text": "Reminders before training, and messages by SMS and WhatsApp"
+   },
+   {
+    "text": "A second person approves a course before it goes live, and learners can move to a newer version of a course"
    }
   ],
   "On hold": [
    {
-    "text": "Admin screens for courses, users, branding and reports: waiting for designs"
+    "text": "Admin areas waiting for designs: brand colours, evaluation rules, the audit log and reports"
    },
    {
     "text": "Studio for creating slides, narration, videos and live sessions: waiting for designs"
    },
    {
-    "text": "Community, course reviews and support requests"
+    "text": "A community inside the app, course reviews and a history of support requests"
    },
    {
-    "text": "Several academies on the test site: the first one sends email; the others wait for their email details"
+    "text": "More academies on the test site, after the first one is open to learners"
    }
   ]
  },
  "decisions": [
+  {
+   "date": "2026-12-13",
+   "text": "Payments are recorded by hand first. Learners send their payment details and proof, and staff approve or reject them. A rejected payment waits for approval again when the learner sends it again. Online payment through a provider comes later."
+  },
+  {
+   "date": "2026-12-13",
+   "text": "Certification is one path with five steps: course, payment, training, assessment and certificate. A step that is not built yet shows as locked."
+  },
+  {
+   "date": "2026-12-13",
+   "text": "The first certificates have a number and a PDF. Digital credentials come later."
+  },
+  {
+   "date": "2026-12-13",
+   "text": "A blocked or archived learner cannot sign in. Staff give a reason, and the learner's history keeps it."
+  },
+  {
+   "date": "2026-12-13",
+   "text": "Learners send support requests from a form in the app, and it emails the academy's support inbox."
+  },
   {
    "date": "2026-12-10",
    "text": "Staff AI assistants only create draft courses. A person checks each course and makes it live."
@@ -129,7 +146,11 @@
   },
   {
    "date": "2026-12-08",
-   "text": "Live training runs in groups of learners with several sessions, and attendance is taken per session."
+   "text": "Live training runs in batches: a group of learners with several sessions. Attendance is taken per session."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Admin screens follow the designer's drawings as closely as possible."
   },
   {
    "date": "2026-12-07",
@@ -145,7 +166,7 @@
   },
   {
    "date": "2026-12-03",
-   "text": "Payment is optional in a certification and will be built last."
+   "text": "A certification can be free or paid."
   },
   {
    "date": "2026-12-03",
@@ -177,11 +198,11 @@
   },
   {
    "date": "2026-12-02",
-   "text": "The course journey is signed off with a sample course. Publishing by an admin is checked later."
+   "text": "The course journey is signed off with a sample course."
   },
   {
    "date": "2026-12-01",
-   "text": "Admin and authoring screens wait for their designs."
+   "text": "Studio screens wait for their designs."
   },
   {
    "date": "2026-11-26",
@@ -194,22 +215,22 @@
  ],
  "open": [
   {
-   "text": "Community: build it into the app or use an existing forum?"
+   "text": "Community: is a link to each academy's own forum enough, or should the app have its own?"
   },
   {
-   "text": "Which tool handles support requests?"
+   "text": "Should course modules open on set dates for a batch, or stay self-paced?"
   },
   {
-   "text": "Which kind of digital certificate does the first release need?"
+   "text": "Should learner pages be translated in full before learners can choose another language?"
   }
  ],
  "teams": {
   "Designer": [
    {
-    "text": "Designs do not cover groups of learners taking a course together (batches). Some pages will change, so the page-by-page check waits for that decision."
+    "text": "Draw the learner screens for a batch whose booking is closed, a cancelled session, and removal from a waiting list."
    },
    {
-    "text": "Design the admin and authoring screens."
+    "text": "Design the remaining admin areas: settings, the audit log and reports. Then the Studio screens."
    },
    {
     "text": "Confirm the short texts we wrote where the design had none."
@@ -222,6 +243,9 @@
    },
    {
     "text": "Draw the progress graph for phones."
+   },
+   {
+    "text": "Draw how staff see and change the slides, readings and questions inside a lesson."
    }
   ],
   "Product and course team": [
@@ -237,7 +261,7 @@
     "text": "Set up the production environment."
    },
    {
-    "text": "Choose the site's own web address. Email sending already works on the test site."
+    "text": "Give the test site its own web address."
    },
    {
     "text": "Choose how daily jobs run, so that training reminders can be sent."
@@ -248,7 +272,7 @@
   ],
   "Business": [
    {
-    "text": "Choose the payment provider, which may differ per academy."
+    "text": "Choose an online payment provider, which may differ per academy."
    },
    {
     "text": "Agree what the first pilot covers: course type, language and single sign-on."
@@ -298,6 +322,21 @@
    "10 Dec",
    "Fixes and test site",
    "Three rounds of fixes, AI course drafts, test site refreshed with working email"
+  ],
+  [
+   "11 Dec",
+   "New admin designs",
+   "Designs for batches, payments, learners and certificates; test site updated"
+  ],
+  [
+   "13 Dec",
+   "Payments, batches, learners",
+   "Payments by hand, batches from draft to closed booking, learners for staff; full test run"
+  ],
+  [
+   "14 Dec",
+   "Test run and fixes",
+   "Second full test run of every journey, on a fresh database, and its fixes"
   ]
  ],
  "helped": [
@@ -315,7 +354,7 @@
   ]
  ],
  "updated": "2026-12-14",
- "updated_time": "16:51",
+ "updated_time": "17:20",
  "pull_requests": {
   "days": {
    "2026-11-24": 2,
@@ -338,7 +377,7 @@
    "2026-12-11": 2,
    "2026-12-12": 0,
    "2026-12-13": 57,
-   "2026-12-14": 12
+   "2026-12-14": 13
   }
  },
  "milestones": [
@@ -364,12 +403,12 @@
   ],
   [
    "Certification",
-   4,
+   5,
    11
   ],
   [
    "Admin and Studio",
-   31,
+   34,
    49
   ],
   [
@@ -388,8 +427,8 @@
   9
  ],
  "ai_usage": {
-  "tokens": 7916563443,
-  "usd": 2973
+  "tokens": 7930453188,
+  "usd": 2978
  },
  "messages": {
   "days": {
@@ -413,20 +452,20 @@
    "2026-12-11": 32,
    "2026-12-12": 8,
    "2026-12-13": 22,
-   "2026-12-14": 25
+   "2026-12-14": 29
   },
-  "instructions": 1322,
-  "questions": 610,
+  "instructions": 1323,
+  "questions": 613,
   "approvals": 412,
   "hours": [
    74,
    91
   ]
  },
- "agents": 368,
+ "agents": 370,
  "code": {
   "tests": 2380,
-  "added": 361562,
+  "added": 361576,
   "removed": 245630
  }
 }
