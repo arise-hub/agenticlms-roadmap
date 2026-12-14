@@ -222,6 +222,9 @@
   },
   {
    "text": "Should learner pages be translated in full before learners can choose another language?"
+  },
+  {
+   "text": "Should the learner app use a side menu or a top navigation bar?"
   }
  ],
  "teams": {
@@ -254,6 +257,9 @@
    },
    {
     "text": "Test the learner pages with a screen reader and at 200% zoom."
+   },
+   {
+    "text": "Finish the lessons and questions of the first certification course."
    }
   ],
   "Infrastructure": [
@@ -268,6 +274,14 @@
    },
    {
     "text": "Test the app with many learners online at once, before the pilot."
+   },
+   {
+    "text": "Choose the monitoring tools for the production site."
+   }
+  ],
+  "Security": [
+   {
+    "text": "Arrange an independent review of the app before go-live."
    }
   ],
   "Business": [
@@ -279,6 +293,9 @@
    },
    {
     "text": "Choose the providers for SMS and WhatsApp messages."
+   },
+   {
+    "text": "Agree how long learners stay signed in without activity."
    }
   ]
  },
@@ -354,7 +371,7 @@
   ]
  ],
  "updated": "2026-12-14",
- "updated_time": "17:20",
+ "updated_time": "17:26",
  "pull_requests": {
   "days": {
    "2026-11-24": 2,
@@ -452,11 +469,11 @@
    "2026-12-11": 32,
    "2026-12-12": 8,
    "2026-12-13": 22,
-   "2026-12-14": 29
+   "2026-12-14": 30
   },
   "instructions": 1323,
   "questions": 613,
-  "approvals": 412,
+  "approvals": 413,
   "hours": [
    74,
    91
