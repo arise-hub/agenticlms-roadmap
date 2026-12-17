@@ -233,7 +233,7 @@
     "text": "Draw the learner screens for a batch whose booking is closed, a cancelled session, and removal from a waiting list."
    },
    {
-    "text": "Design the remaining admin areas: settings, the audit log and reports. Then the Studio screens."
+    "text": "Review the newly designed admin areas (settings, waiting work, audit log, reports) with us before they are built. Then the Studio screens."
    },
    {
     "text": "Confirm the short texts we wrote where the design had none."
@@ -370,8 +370,152 @@
    "Run before every change to the app is merged."
   ]
  ],
- "updated": "2026-12-14",
- "updated_time": "17:26",
+ "status": {
+  "as_of": "2026-12-17",
+  "summary": [
+   "Most screens for learners and staff are built. The full certification journey is not: it stops after training, before the assessment and the certificate.",
+   "The test site is being updated to the latest version today. Until then it lacks the latest fixes.",
+   "The test site's academy has no certification course yet, so the certification screens stay hidden there. Loading one is the next step after the update.",
+   "Some built screens still differ from the designs. They are listed below with what happens next."
+  ],
+  "legend": {
+   "ready": "Ready to test",
+   "update": "Ready after the test site update",
+   "partly": "Partly built",
+   "planned": "Not built yet"
+  },
+  "journeys": [
+   {
+    "name": "Create an account, verify the email, sign in, reset the password",
+    "who": "Learner",
+    "state": "ready",
+    "note": "Hidden code digits and the phone country check come with the update."
+   },
+   {
+    "name": "Browse courses, take a course, knowledge checks, progress, notifications, profile",
+    "who": "Learner",
+    "state": "ready",
+    "note": "The first certification course still has sample lessons and questions."
+   },
+   {
+    "name": "Build a course with videos, documents and captions, preview it, make it live",
+    "who": "Staff",
+    "state": "ready",
+    "note": "Opening a course by its name in the list comes with the update. Paid courses cannot be paid for yet."
+   },
+   {
+    "name": "Academies, admins, trainers and roles",
+    "who": "Platform",
+    "state": "ready",
+    "note": "Team invitations by email, as designed, are not built: staff get a one-time password."
+   },
+   {
+    "name": "Learners for staff: profiles, invitations, blocking, archiving, progress, exports",
+    "who": "Staff",
+    "state": "ready",
+    "note": "Learner stages stop at training."
+   },
+   {
+    "name": "Training batches for staff: sessions, bookings, waiting list, attendance marks",
+    "who": "Staff",
+    "state": "ready",
+    "note": "Confirming and locking attendance is not built yet."
+   },
+   {
+    "name": "Pay the certification fee: the learner sends details and proof, staff approve or reject",
+    "who": "Learner and staff",
+    "state": "update",
+    "note": "Needs the certification course on the test site. Online payment comes later."
+   },
+   {
+    "name": "Book a training place, waiting list, missed training and rebooking",
+    "who": "Learner and staff",
+    "state": "update",
+    "note": "Needs the certification course on the test site."
+   },
+   {
+    "name": "Certification path and the dashboard path card",
+    "who": "Learner",
+    "state": "partly",
+    "note": "Course, payment and training steps are built. Assessment and certificate are not."
+   },
+   {
+    "name": "Help answers and the support form",
+    "who": "Learner",
+    "state": "update",
+    "note": "Help answers need loading on the test site. The history of your own requests is not built."
+   },
+   {
+    "name": "Assessment: hand in work, review, extensions",
+    "who": "Learner and staff",
+    "state": "planned",
+    "note": "Designed. Next in the certification work."
+   },
+   {
+    "name": "Certificates: templates, issuing, the learner's certificates page",
+    "who": "Learner and staff",
+    "state": "planned",
+    "note": "Designed. Follows the assessment."
+   },
+   {
+    "name": "Academy settings and rules",
+    "who": "Staff",
+    "state": "planned",
+    "note": "Designed. A few settings exist on the academy page today."
+   },
+   {
+    "name": "Work waiting for staff, audit log, reports",
+    "who": "Staff",
+    "state": "planned",
+    "note": "Designed recently. Not started."
+   },
+   {
+    "name": "Community page and course reviews",
+    "who": "Learner",
+    "state": "planned",
+    "note": "Today Community links to the academy's own forum. An in-app page is an open question."
+   }
+  ],
+  "design": [
+   {
+    "text": "Learner payment screens: the side panel, the pending state, the payment timeline and the dashboard notices differ from the designs.",
+    "next": "One small change, after the test site update."
+   },
+   {
+    "text": "My Progress: tile spacing, the pass-mark line on the graph and the streak rows on phones.",
+    "next": "One small change."
+   },
+   {
+    "text": "Attendance: the batch page offers to confirm attendance, but confirming and locking it is not built.",
+    "next": "Part of the certification work."
+   },
+   {
+    "text": "Settings: the menu opens the academy page instead of the designed Rules, Team and Services tabs.",
+    "next": "With the settings work."
+   },
+   {
+    "text": "Team: staff are added with a one-time password, not invited by email, and roles cannot be changed from the list.",
+    "next": "With the settings work."
+   },
+   {
+    "text": "About twenty smaller differences in filters, links and wording across both portals.",
+    "next": "Fixed alongside the areas they belong to."
+   }
+  ],
+  "issues": {
+   "reported": 46,
+   "closed": 4,
+   "lines": [
+    "6 are fixed and reach the test site with today's update.",
+    "6 are fixed on the test site and wait for a recheck by the testers.",
+    "5 depend on the certification course being loaded on the test site, or on planned work.",
+    "The others are new features, open decisions, or need more detail from the person who reported them.",
+    "From now on, each fixed issue goes back to its reporter with steps to check it."
+   ]
+  }
+ },
+ "updated": "2026-12-17",
+ "updated_time": "19:32",
  "pull_requests": {
   "days": {
    "2026-11-24": 2,
@@ -394,7 +538,10 @@
    "2026-12-11": 2,
    "2026-12-12": 0,
    "2026-12-13": 57,
-   "2026-12-14": 13
+   "2026-12-14": 13,
+   "2026-12-15": 2,
+   "2026-12-16": 0,
+   "2026-12-17": 0
   }
  },
  "milestones": [
@@ -469,20 +616,23 @@
    "2026-12-11": 32,
    "2026-12-12": 8,
    "2026-12-13": 22,
-   "2026-12-14": 30
+   "2026-12-14": 41,
+   "2026-12-15": 27,
+   "2026-12-16": 3,
+   "2026-12-17": 6
   },
-  "instructions": 1323,
-  "questions": 613,
-  "approvals": 413,
+  "instructions": 1350,
+  "questions": 629,
+  "approvals": 417,
   "hours": [
-   74,
-   91
+   76,
+   94
   ]
  },
- "agents": 370,
+ "agents": 381,
  "code": {
   "tests": 2380,
-  "added": 361576,
-  "removed": 245630
+  "added": 362317,
+  "removed": 245678
  }
 }
