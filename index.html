@@ -8,6 +8,9 @@ main{max-width:1400px;margin:auto;padding:24px 20px;display:grid;grid-template-c
 ul{padding-left:18px}li{margin-bottom:8px}li small{display:block}.unsure{background:#fff3c4}.unsure small{color:#7a4b00}
 .chart{display:flex;gap:6px;height:130px}.chart div{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:12px}.chart i{display:block;border-radius:3px 3px 0 0}.chart span{color:#5c5567;border-top:1px solid #d5d0dc}
 .bar{margin-bottom:11px}.bar p{display:flex;justify-content:space-between;gap:12px;color:#17131c;font-size:15px}.track{height:9px;border-radius:5px;background:#ebe7f0;overflow:hidden}.track i{display:block;height:100%;background:linear-gradient(90deg,#f04e00,#5a00a8)}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;font-size:13px;font-weight:600;white-space:nowrap}.s-ready{background:#e3f5e8;color:#11632f}.s-update{background:#e6eefc;color:#1d4fae}.s-partly{background:#fff1d6;color:#8a5300}.s-planned{background:#efedf2;color:#5c5567}
+.counts{display:flex;flex-wrap:wrap;gap:10px}.counts div{flex:1 1 160px;border-radius:12px;padding:12px 14px}.counts b{display:block;font-size:28px;line-height:1.1}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #ebe7f0;vertical-align:top}th{font-size:13px;color:#5c5567;font-weight:600}td small{display:block;color:#5c5567;margin-top:2px}@media(max-width:640px){thead{display:none}tr{display:block;padding:8px 0;border-bottom:1px solid #ebe7f0}td{display:block;border:0;padding:2px 0}}
 .ratio{display:flex;justify-content:space-between;gap:8px}.ratio b{display:block;font-size:24px}.item{margin-bottom:10px}.item strong,.item small{display:block}.item p{font-size:15px}.steps .item{border-top:4px solid #f04e00;padding-top:8px}footer{font-size:13px}
 </style></head><body><main><p>Loading…</p></main><script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]),num=n=>n.toLocaleString('en-US'),sum=a=>a.reduce((x,y)=>x+y,0);
@@ -24,7 +27,13 @@ const kp=[P&&[sum(Object.values(P.days)),'pull requests merged'],M&&[Math.round(
 const ratio=P&&H?Object.entries(P.days).filter(([d,n])=>n>2&&H.days[d]).slice(-5).map(([d,n])=>`<div><b>${Math.round(H.days[d]/n)}</b><small>${date(d)}</small></div>`).join(''):'';
 const facts=[K&&['~'+num(K.tests),'automated tests'],K&&[Math.round(K.removed/1e3)+'k',`lines removed, mostly the old app; ${Math.round(K.added/1e3)}k added`],U&&M&&['~$'+Math.round(U.usd/done),'AI usage per finished item, at list prices']].filter(Boolean);
 const group=o=>o?Object.entries(o).map(([t,a])=>card(t,items(a))).join(''):'';
-const parts=[['roadmap','Roadmap',row(group(D.roadmap),'five')
+const S=D.status,pill=k=>`<span class="pill s-${k}">${esc(S.legend[k])}</span>`;
+const status=S?`<section><h3>Where things stand on ${date(S.as_of,1)}</h3>${items(S.summary.map(text=>({text})))}</section>`
++`<div class="counts">${Object.keys(S.legend).map(k=>`<div class="s-${k}"><b>${S.journeys.filter(j=>j.state===k).length}</b>${esc(S.legend[k])}</div>`).join('')}</div>`
++card('Journeys',`<table><thead><tr><th>Journey</th><th>For</th><th>State</th></tr></thead><tbody>${S.journeys.map(j=>`<tr><td>${esc(j.name)}<small>${esc(j.note)}</small></td><td>${esc(j.who)}</td><td>${pill(j.state)}</td></tr>`).join('')}</tbody></table>`)
++row(card('Where built screens differ from the designs',`<ul>${S.design.map(d=>`<li>${esc(d.text)}<small>Next: ${esc(d.next)}</small></li>`).join('')}</ul>`)
++card('Reported issues',`<div class="ratio"><div><b>${S.issues.reported}</b><small>reported</small></div><div><b>${S.issues.closed}</b><small>closed</small></div><div><b>${S.issues.reported-S.issues.closed}</b><small>open</small></div></div><ul style="margin-top:12px">${S.issues.lines.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`)):'';
+const parts=[['status','Status',status],['roadmap','Roadmap',row(group(D.roadmap),'five')
 +(D.timeline?`<section>${row(D.timeline.map(([w,t,p])=>`<div class="item"><small>${esc(w)}</small><strong>${esc(t)}</strong><p>${esc(p)}</p></div>`).join(''),'five steps')}</section>`:'')
 +row(card('What helped most',(D.helped||[]).map(([t,p])=>`<div class="item"><strong>${esc(t)}</strong><p>${esc(p)}</p></div>`).join(''))+card('Behind the scenes',facts.map(([v,l])=>`<div class="item"><strong style="font-size:22px">${v}</strong><p>${l}</p></div>`).join('')))],
 ['numbers','Numbers',(kp.length?`<div class="kpis">${kp.map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')}</div>`:'')
