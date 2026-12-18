@@ -637,17 +637,17 @@
  },
  "triage": {
   "as_of": "2026-12-18",
-  "time": "13:13",
-  "open": 30,
+  "time": "14:40",
+  "open": 44,
   "decisions": {
-   "accepted": 0,
-   "needs_info": 0,
-   "not_accepted": 11,
+   "accepted": 14,
+   "needs_info": 2,
+   "not_accepted": 12,
    "awaiting_update": 10,
-   "not_yet": 9
+   "not_yet": 6
   },
   "history": {
-   "2026-12-18": 35
+   "2026-12-18": 38
   },
   "lines": [
    "Hourly review of reported issues started today. All open reports are reviewed in the first run."
