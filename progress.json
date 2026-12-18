@@ -634,5 +634,23 @@
   "tests": 2380,
   "added": 362317,
   "removed": 245678
+ },
+ "triage": {
+  "as_of": "2026-12-18",
+  "time": "13:13",
+  "open": 30,
+  "decisions": {
+   "accepted": 0,
+   "needs_info": 0,
+   "not_accepted": 11,
+   "awaiting_update": 10,
+   "not_yet": 9
+  },
+  "history": {
+   "2026-12-18": 35
+  },
+  "lines": [
+   "Hourly review of reported issues started today. All open reports are reviewed in the first run."
+  ]
  }
 }
