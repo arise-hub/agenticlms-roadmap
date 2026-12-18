@@ -115,190 +115,6 @@
    }
   ]
  },
- "decisions": [
-  {
-   "date": "2026-12-13",
-   "text": "Payments are recorded by hand first. Learners send their payment details and proof, and staff approve or reject them. A rejected payment waits for approval again when the learner sends it again. Online payment through a provider comes later."
-  },
-  {
-   "date": "2026-12-13",
-   "text": "Certification is one path with five steps: course, payment, training, assessment and certificate. A step that is not built yet shows as locked."
-  },
-  {
-   "date": "2026-12-13",
-   "text": "The first certificates have a number and a PDF. Digital credentials come later."
-  },
-  {
-   "date": "2026-12-13",
-   "text": "A blocked or archived learner cannot sign in. Staff give a reason, and the learner's history keeps it."
-  },
-  {
-   "date": "2026-12-13",
-   "text": "Learners send support requests from a form in the app, and it emails the academy's support inbox."
-  },
-  {
-   "date": "2026-12-10",
-   "text": "Staff AI assistants only create draft courses. A person checks each course and makes it live."
-  },
-  {
-   "date": "2026-12-10",
-   "text": "The test site sends learner email through a mail service on its own address. Developers' computers only use a test inbox."
-  },
-  {
-   "date": "2026-12-08",
-   "text": "Live training runs in batches: a group of learners with several sessions. Attendance is taken per session."
-  },
-  {
-   "date": "2026-12-08",
-   "text": "Admin screens follow the designer's drawings as closely as possible."
-  },
-  {
-   "date": "2026-12-07",
-   "text": "The test site holds no data worth keeping, so it can be reset to an empty database when needed."
-  },
-  {
-   "date": "2026-12-05",
-   "text": "Academies never share courses or texts. Each one has its own."
-  },
-  {
-   "date": "2026-12-05",
-   "text": "The screens for creating academies are built now, before their designs."
-  },
-  {
-   "date": "2026-12-03",
-   "text": "A certification can be free or paid."
-  },
-  {
-   "date": "2026-12-03",
-   "text": "Learners get notifications for a verified account, a new enrollment and a completed course first. Other kinds follow later."
-  },
-  {
-   "date": "2026-12-03",
-   "text": "The learner app aims for the WCAG 2.1 AA accessibility standard."
-  },
-  {
-   "date": "2026-12-03",
-   "text": "Only learners who completed a course may review it, once reviews are built."
-  },
-  {
-   "date": "2026-12-03",
-   "text": "Learners can choose \"Not now\" for certification and continue later."
-  },
-  {
-   "date": "2026-12-03",
-   "text": "Each academy chooses its own brand picture and course cover colors. Icons are the same for everyone."
-  },
-  {
-   "date": "2026-12-02",
-   "text": "Learners stay on the course version they started when a new version is published."
-  },
-  {
-   "date": "2026-12-02",
-   "text": "Each academy has its own texts. They are stored as data, not in the code."
-  },
-  {
-   "date": "2026-12-02",
-   "text": "The course journey is signed off with a sample course."
-  },
-  {
-   "date": "2026-12-01",
-   "text": "Studio screens wait for their designs."
-  },
-  {
-   "date": "2026-11-26",
-   "text": "The old app was not live, so old screens are removed instead of kept alongside the new ones."
-  },
-  {
-   "date": "2026-11-26",
-   "text": "Course authoring moves to the same technology (React) as the learner app."
-  }
- ],
- "open": [
-  {
-   "text": "Community: is a link to each academy's own forum enough, or should the app have its own?"
-  },
-  {
-   "text": "Should course modules open on set dates for a batch, or stay self-paced?"
-  },
-  {
-   "text": "Should learner pages be translated in full before learners can choose another language?"
-  },
-  {
-   "text": "Should the learner app use a side menu or a top navigation bar?"
-  }
- ],
- "teams": {
-  "Designer": [
-   {
-    "text": "Draw the learner screens for a batch whose booking is closed, a cancelled session, and removal from a waiting list."
-   },
-   {
-    "text": "Review the newly designed admin areas (settings, waiting work, audit log, reports) with us before they are built. Then the Studio screens."
-   },
-   {
-    "text": "Confirm the short texts we wrote where the design had none."
-   },
-   {
-    "text": "Draw how learners hand in a PDF for a practice exercise."
-   },
-   {
-    "text": "Supply the list of roles for the sign-up page."
-   },
-   {
-    "text": "Draw the progress graph for phones."
-   },
-   {
-    "text": "Draw how staff see and change the slides, readings and questions inside a lesson."
-   }
-  ],
-  "Product and course team": [
-   {
-    "text": "Have native speakers review the translations."
-   },
-   {
-    "text": "Test the learner pages with a screen reader and at 200% zoom."
-   },
-   {
-    "text": "Finish the lessons and questions of the first certification course."
-   }
-  ],
-  "Infrastructure": [
-   {
-    "text": "Set up the production environment."
-   },
-   {
-    "text": "Give the test site its own web address."
-   },
-   {
-    "text": "Choose how daily jobs run, so that training reminders can be sent."
-   },
-   {
-    "text": "Test the app with many learners online at once, before the pilot."
-   },
-   {
-    "text": "Choose the monitoring tools for the production site."
-   }
-  ],
-  "Security": [
-   {
-    "text": "Arrange an independent review of the app before go-live."
-   }
-  ],
-  "Business": [
-   {
-    "text": "Choose an online payment provider, which may differ per academy."
-   },
-   {
-    "text": "Agree what the first pilot covers: course type, language and single sign-on."
-   },
-   {
-    "text": "Choose the providers for SMS and WhatsApp messages."
-   },
-   {
-    "text": "Agree how long learners stay signed in without activity."
-   }
-  ]
- },
  "timeline": [
   [
    "24–27 Nov",
@@ -371,12 +187,12 @@
   ]
  ],
  "status": {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "summary": [
-   "Most screens for learners and staff are built. The full certification journey is not: it stops after training, before the assessment and the certificate.",
-   "The test site is being updated to the latest version today. Until then it lacks the latest fixes.",
-   "The test site's academy has no certification course yet, so the certification screens stay hidden there. Loading one is the next step after the update.",
-   "Some built screens still differ from the designs. They are listed below with what happens next."
+   "The certification chain is built on main: attendance confirm, assessments, certificate templates and issue, the five-step path, and Settings › Rules and Services.",
+   "On 18 Dec the whole chain passed end to end in a real browser against a real backend.",
+   "All automated checks are green on main.",
+   "QA can test the chain on the test site after the next release and the loading of a certification course there."
   ],
   "legend": {
    "ready": "Ready to test",
@@ -413,13 +229,13 @@
     "name": "Learners for staff: profiles, invitations, blocking, archiving, progress, exports",
     "who": "Staff",
     "state": "ready",
-    "note": "Learner stages stop at training."
+    "note": "The Assessment, Certificate and Certified stages come with the update."
    },
    {
     "name": "Training batches for staff: sessions, bookings, waiting list, attendance marks",
     "who": "Staff",
     "state": "ready",
-    "note": "Confirming and locking attendance is not built yet."
+    "note": "Confirming, locking and changing attendance come with the update."
    },
    {
     "name": "Pay the certification fee: the learner sends details and proof, staff approve or reject",
@@ -436,8 +252,8 @@
    {
     "name": "Certification path and the dashboard path card",
     "who": "Learner",
-    "state": "partly",
-    "note": "Course, payment and training steps are built. Assessment and certificate are not."
+    "state": "update",
+    "note": "All five steps are built. Needs the certification course on the test site."
    },
    {
     "name": "Help answers and the support form",
@@ -448,20 +264,20 @@
    {
     "name": "Assessment: hand in work, review, extensions",
     "who": "Learner and staff",
-    "state": "planned",
-    "note": "Designed. Next in the certification work."
+    "state": "update",
+    "note": "Hand in, autosave, changes, resubmit, approve, reject, extensions. Needs the certification course on the test site."
    },
    {
     "name": "Certificates: templates, issuing, the learner's certificates page",
     "who": "Learner and staff",
-    "state": "planned",
-    "note": "Designed. Follows the assessment."
+    "state": "update",
+    "note": "Templates, issue, check a number, revoke, reissue, renew. Needs the certification course on the test site. Names in some Indian scripts do not print on the PDF yet."
    },
    {
     "name": "Academy settings and rules",
     "who": "Staff",
-    "state": "planned",
-    "note": "Designed. A few settings exist on the academy page today."
+    "state": "update",
+    "note": "Rules, Team, Services and How to pay. Some settings show Coming soon; inviting staff by email is not built."
    },
    {
     "name": "Work waiting for staff, audit log, reports",
@@ -473,33 +289,25 @@
     "name": "Community page and course reviews",
     "who": "Learner",
     "state": "planned",
-    "note": "Today Community links to the academy's own forum. An in-app page is an open question."
+    "note": "Today Community links to the academy's own forum. An in-app page comes later."
    }
   ],
   "design": [
    {
-    "text": "Learner payment screens: the side panel, the pending state, the payment timeline and the dashboard notices differ from the designs.",
-    "next": "One small change, after the test site update."
+    "text": "The Design alignment tab lists every place where the built screens differ from the design, each with its reason (65 in all, 6 of them to be fixed).",
+    "next": "Kept up to date after each design review."
    },
    {
-    "text": "My Progress: tile spacing, the pass-mark line on the graph and the streak rows on phones.",
-    "next": "One small change."
+    "text": "Certificate PDF: names in some Indian scripts print as question marks.",
+    "next": "To be fixed."
    },
    {
-    "text": "Attendance: the batch page offers to confirm attendance, but confirming and locking it is not built.",
-    "next": "Part of the certification work."
+    "text": "Session page: marking attendance lacks the drawn status badges and row menus, and the filled Present and Absent buttons are hard to read in the dark theme.",
+    "next": "To be fixed."
    },
    {
-    "text": "Settings: the menu opens the academy page instead of the designed Rules, Team and Services tabs.",
-    "next": "With the settings work."
-   },
-   {
-    "text": "Team: staff are added with a one-time password, not invited by email, and roles cannot be changed from the list.",
-    "next": "With the settings work."
-   },
-   {
-    "text": "About twenty smaller differences in filters, links and wording across both portals.",
-    "next": "Fixed alongside the areas they belong to."
+    "text": "Learner payment page: a manual payment form instead of the hand-off to a payment provider.",
+    "next": "Waiting for the designer to confirm."
    }
   ],
   "issues": {
@@ -514,8 +322,638 @@
    ]
   }
  },
- "updated": "2026-12-17",
- "updated_time": "19:32",
+ "design_alignment": {
+  "as_of": "2026-12-18",
+  "intro": [
+   "The Figma design is the reference for every screen. This tab lists every place where the built screens differ from it, and why.",
+   "Differences found in the certification work were fixed before it ended, except the ones below. Each has a reason: decided on purpose, waiting for data, planned for later, not drawn in the design, waiting for the designer, or to be fixed."
+  ],
+  "areas": [
+   [
+    "Learner app · Payments",
+    6,
+    3
+   ],
+   [
+    "Learner app · Wording",
+    1,
+    0
+   ],
+   [
+    "Learner app · Courses",
+    6,
+    0
+   ],
+   [
+    "Learner app · Assessment",
+    8,
+    3
+   ],
+   [
+    "Learner app · Certificates",
+    6,
+    2
+   ],
+   [
+    "Learner app · Certification path",
+    1,
+    2
+   ],
+   [
+    "Learner app · Sign-in",
+    1,
+    0
+   ],
+   [
+    "Admin apps · Settings",
+    9,
+    3
+   ],
+   [
+    "Admin apps · Sessions and batches",
+    5,
+    4
+   ],
+   [
+    "Admin apps · Learners",
+    6,
+    1
+   ],
+   [
+    "Admin apps · Assessments",
+    5,
+    4
+   ],
+   [
+    "Admin apps · Certificates",
+    10,
+    1
+   ],
+   [
+    "Admin apps · Courses",
+    1,
+    1
+   ]
+  ],
+  "rows": [
+   {
+    "app": "Learner",
+    "area": "Payments",
+    "screen": "Payments › Payment page",
+    "frames": "071–087",
+    "differs": "A manual payment form instead of the hand-off to the payment provider: no Continue to the payment provider, no copy buttons; the provider's reference is our Payment ID",
+    "why": "Designer to confirm"
+   },
+   {
+    "app": "Learner",
+    "area": "Payments",
+    "screen": "Payments › Earlier attempts",
+    "frames": "087",
+    "differs": "Shown as the event list, not the drawn table",
+    "why": "Designer to confirm"
+   },
+   {
+    "app": "Learner",
+    "area": "Payments",
+    "screen": "Payments › Payment page, Profile › Payments",
+    "frames": "074–087, 086",
+    "differs": "No Download Payment Details or Download Receipt",
+    "why": "Planned for later"
+   },
+   {
+    "app": "Learner",
+    "area": "Payments",
+    "screen": "Profile › Payments",
+    "frames": "044",
+    "differs": "\"How payment works\" uses our own words for manual payments",
+    "why": "Designer to confirm"
+   },
+   {
+    "app": "Learner",
+    "area": "Payments",
+    "screen": "Profile › Payments, Summary",
+    "frames": "044",
+    "differs": "The \"Total paid\" line reads \"Nothing confirmed yet.\" when nothing is paid",
+    "why": "Needs data the app does not have yet"
+   },
+   {
+    "app": "Learner",
+    "area": "Payments",
+    "screen": "Payments › How to pay card",
+    "frames": "071",
+    "differs": "The academy's text is shown as written, with no formatting",
+    "why": "Designer to confirm"
+   },
+   {
+    "app": "Learner",
+    "area": "Wording",
+    "screen": "All certification screens",
+    "frames": "071, 076, 034, 111–125",
+    "differs": "The academy name is not written: \"With the Team\", \"the team\", \"Receive your certificate\", \"Keep learning: browse more courses.\"",
+    "why": "Decided"
+   },
+   {
+    "app": "Learner",
+    "area": "Courses",
+    "screen": "Course › Knowledge check result",
+    "frames": "036, 063",
+    "differs": "Answer reasons are shown after a passed attempt (none after a failed one)",
+    "why": "Designer to confirm"
+   },
+   {
+    "app": "Learner",
+    "area": "Assessment",
+    "screen": "Assessment page",
+    "frames": "125",
+    "differs": "Round 2 and later are labelled \"Resubmission\", not \"Attempt 2\"",
+    "why": "Decided"
+   },
+   {
+    "app": "Learner",
+    "area": "Assessment",
+    "screen": "Assessment page, locked",
+    "frames": "023, 107",
+    "differs": "No brief preview (\"What the assessment asks for\") and no \"14 days\" while locked",
+    "why": "Needs data the app does not have yet"
+   },
+   {
+    "app": "Learner",
+    "area": "Assessment",
+    "screen": "Assessment page, Request Extension",
+    "frames": "112–115",
+    "differs": "An inline form (reason, 500 characters), not a dialog",
+    "why": "Not drawn in the design"
+   },
+   {
+    "app": "Learner",
+    "area": "Assessment",
+    "screen": "Assessment page, after the deadline",
+    "frames": "112, 113",
+    "differs": "The draft is read-only; \"keep working on your draft\" reads \"Your draft is kept while the team reviews your request\"",
+    "why": "Decided"
+   },
+   {
+    "app": "Learner",
+    "area": "Assessment",
+    "screen": "Assessment page, no extension left",
+    "frames": "112, 115",
+    "differs": "Contact Support only, with the 112 heading",
+    "why": "Not drawn in the design"
+   },
+   {
+    "app": "Learner",
+    "area": "Assessment",
+    "screen": "Assessment page",
+    "frames": "110–118",
+    "differs": "Time zone shown as \"GMT+5:30\"",
+    "why": "Planned for later"
+   },
+   {
+    "app": "Learner",
+    "area": "Assessment",
+    "screen": "Assessment page, stage tiles",
+    "frames": "109, 112, 116, 125",
+    "differs": "Line icons where the frames draw multicolour ones (118 matches)",
+    "why": "To be fixed"
+   },
+   {
+    "app": "Learner",
+    "area": "Assessment",
+    "screen": "Assessment page, Your certificate is ready",
+    "frames": "118",
+    "differs": "The certificate thumbnail is text (label, name, title): no logo or artwork",
+    "why": "Needs data the app does not have yet"
+   },
+   {
+    "app": "Learner",
+    "area": "Certificates",
+    "screen": "Certificates page",
+    "frames": "119",
+    "differs": "No \"Image for Sharing (PNG)\"",
+    "why": "Needs data the app does not have yet"
+   },
+   {
+    "app": "Learner",
+    "area": "Certificates",
+    "screen": "Certificates › Share",
+    "frames": "119–121",
+    "differs": "The phone share sheet, else the text is copied; no public certificate page",
+    "why": "Decided"
+   },
+   {
+    "app": "Learner",
+    "area": "Certificates",
+    "screen": "Certificates › Ask for a Correction",
+    "frames": "119–121",
+    "differs": "Opens the Help form (topic Certificate, with the number); hidden when the academy has no support address",
+    "why": "Decided"
+   },
+   {
+    "app": "Learner",
+    "area": "Certificates",
+    "screen": "Profile › Achievements",
+    "frames": "123",
+    "differs": "The Achievements section is not shown",
+    "why": "Needs data the app does not have yet"
+   },
+   {
+    "app": "Learner",
+    "area": "Certificates",
+    "screen": "Certificates › Course switcher",
+    "frames": "124",
+    "differs": "Pills use the full course title",
+    "why": "Needs data the app does not have yet"
+   },
+   {
+    "app": "Learner",
+    "area": "Certificates",
+    "screen": "Certification Path, certificate issued",
+    "frames": "121",
+    "differs": "The \"certificate issued\" box and the step markers are orange (frame: green box, markers in per-step gradient colours)",
+    "why": "To be fixed"
+   },
+   {
+    "app": "Learner",
+    "area": "Certification path",
+    "screen": "Certification path, free certification",
+    "frames": "034, 071",
+    "differs": "Four steps, no Payment step; Training drops \"and pay the certification fee\"",
+    "why": "Decided"
+   },
+   {
+    "app": "Learner",
+    "area": "Courses",
+    "screen": "Browse Courses",
+    "frames": "02",
+    "differs": "No Pricing filter (only Free courses are offered)",
+    "why": "Decided"
+   },
+   {
+    "app": "Learner",
+    "area": "Courses",
+    "screen": "Browse Courses",
+    "frames": "019",
+    "differs": "No Format filter",
+    "why": "Decided"
+   },
+   {
+    "app": "Learner",
+    "area": "Courses",
+    "screen": "Browse Courses",
+    "frames": "019",
+    "differs": "Topic lists only categories that have a listed course, in the academy's order",
+    "why": "Not drawn in the design"
+   },
+   {
+    "app": "Learner",
+    "area": "Courses",
+    "screen": "Course page, How certification works",
+    "frames": "034",
+    "differs": "\"You submit the capstone\" reads \"You submit the assessment\" (the Payment page says the same since)",
+    "why": "Decided"
+   },
+   {
+    "app": "Learner",
+    "area": "Courses",
+    "screen": "Course page",
+    "frames": "029",
+    "differs": "The chip shows the real status (Not Started), not the drawn \"In Progress\"",
+    "why": "Designer to confirm"
+   },
+   {
+    "app": "Learner",
+    "area": "Sign-in",
+    "screen": "Sign-in, session expired",
+    "frames": "none",
+    "differs": "\"Your session has expired\" notice above the form",
+    "why": "Designer to confirm"
+   },
+   {
+    "app": "Admin",
+    "area": "Settings",
+    "screen": "Settings › Rules",
+    "frames": "01–07",
+    "differs": "No Booking, Attendance or Upload limits sections",
+    "why": "Decided"
+   },
+   {
+    "app": "Admin",
+    "area": "Settings",
+    "screen": "Settings › Rules › Assessment",
+    "frames": "01",
+    "differs": "Lead: \"Applies to assessments opened from now on.\"",
+    "why": "Decided"
+   },
+   {
+    "app": "Admin",
+    "area": "Settings",
+    "screen": "Settings › Rules › General",
+    "frames": "01",
+    "differs": "The time zone is saved apart: not counted in \"differs from default\", Reset leaves it, hint \"Default: UTC.\"",
+    "why": "Decided"
+   },
+   {
+    "app": "Admin",
+    "area": "Settings",
+    "screen": "Settings › header",
+    "frames": "01–30",
+    "differs": "An extra \"Academy setup\" link; email, logos, sign-in page, support and legal stay on the academy page",
+    "why": "Planned for later"
+   },
+   {
+    "app": "Admin",
+    "area": "Settings",
+    "screen": "Settings › Team",
+    "frames": "08–26",
+    "differs": "Today's list: no Batches assigned, Invited status, row menu or roles table; Add uses a one-time password",
+    "why": "Planned for later"
+   },
+   {
+    "app": "Admin",
+    "area": "Settings",
+    "screen": "Settings, all tabs, phone",
+    "frames": "none",
+    "differs": "One-column phone layout",
+    "why": "Not drawn in the design"
+   },
+   {
+    "app": "Admin",
+    "area": "Settings",
+    "screen": "Settings › Services",
+    "frames": "30",
+    "differs": "Email reads \"In use\", not \"Simulated\" (the portal sends real email)",
+    "why": "Designer to confirm"
+   },
+   {
+    "app": "Admin",
+    "area": "Settings",
+    "screen": "Settings › Services › How to pay",
+    "frames": "30",
+    "differs": "A plain text box (up to 2,000 characters) on \"Payments added in the portal\"",
+    "why": "Designer to confirm"
+   },
+   {
+    "app": "Admin",
+    "area": "Settings",
+    "screen": "Settings › Services",
+    "frames": "30",
+    "differs": "\"Every message of the flow is sent to the learner by email\" is broader than what is sent (attendance changes and submit receipts are in-app only)",
+    "why": "Designer to confirm"
+   },
+   {
+    "app": "Admin",
+    "area": "Sessions and batches",
+    "screen": "Sessions › Session page",
+    "frames": "24",
+    "differs": "Confirm attendance stays disabled until every learner is marked",
+    "why": "Decided"
+   },
+   {
+    "app": "Admin",
+    "area": "Sessions and batches",
+    "screen": "Sessions › Session page",
+    "frames": "24",
+    "differs": "No per-row status badges while marking, no outlined \"Mark the rest present\" button, no \"…\" menu on Learners booked rows",
+    "why": "To be fixed"
+   },
+   {
+    "app": "Admin",
+    "area": "Sessions and batches",
+    "screen": "Sessions › Session page, dark theme",
+    "frames": "24",
+    "differs": "White text on the filled Present/Absent buttons has 3.2:1 contrast (the orange action colour)",
+    "why": "To be fixed"
+   },
+   {
+    "app": "Admin",
+    "area": "Sessions and batches",
+    "screen": "Batches › Batch sessions table",
+    "frames": "29",
+    "differs": "\"Confirmed\" without present and absent counts",
+    "why": "Needs data the app does not have yet"
+   },
+   {
+    "app": "Admin",
+    "area": "Learners",
+    "screen": "Learners › Profile",
+    "frames": "28",
+    "differs": "Names the waiting session only when exactly one session has ended",
+    "why": "Needs data the app does not have yet"
+   },
+   {
+    "app": "Admin",
+    "area": "Learners",
+    "screen": "Learners › Profile, Assessment card",
+    "frames": "48",
+    "differs": "No \"Cannot continue\" reason while the next attempt is open (the frame conflicts with its tab)",
+    "why": "Designer to confirm"
+   },
+   {
+    "app": "Admin",
+    "area": "Learners",
+    "screen": "Learners › Profile, stages",
+    "frames": "30, 31, 48, 50",
+    "differs": "The Training badge reads \"Attended\", not \"Confirmed\"; no badge after an assessment opened by hand",
+    "why": "Designer to confirm"
+   },
+   {
+    "app": "Admin",
+    "area": "Learners",
+    "screen": "Learners › Profile",
+    "frames": "31, 34, 36",
+    "differs": "No Internal notes, audit-log button, \"Show all N events\" or History reason line",
+    "why": "Planned for later"
+   },
+   {
+    "app": "Admin",
+    "area": "Learners",
+    "screen": "Learners › Profile",
+    "frames": "46",
+    "differs": "The panel still has Open booking",
+    "why": "Planned for later"
+   },
+   {
+    "app": "Admin",
+    "area": "Learners",
+    "screen": "Learners › Profile, Certificates card",
+    "frames": "32–34",
+    "differs": "Dates as \"25 Nov 2028\", not in figures as drawn",
+    "why": "Decided"
+   },
+   {
+    "app": "Admin",
+    "area": "Assessments",
+    "screen": "Assessments › List",
+    "frames": "C01–C04",
+    "differs": "No Export, Status or date filters, More filters or sorting; search by learner name or email only",
+    "why": "Needs data the app does not have yet"
+   },
+   {
+    "app": "Admin",
+    "area": "Assessments",
+    "screen": "Assessments › Row menu",
+    "frames": "C02",
+    "differs": "Menu items are text only (frame: an icon beside each)",
+    "why": "To be fixed"
+   },
+   {
+    "app": "Admin",
+    "area": "Assessments",
+    "screen": "Assessments › Review page, approved",
+    "frames": "C13",
+    "differs": "No \"certificate was made\" line; says the learner is eligible and points to Certificates",
+    "why": "Decided"
+   },
+   {
+    "app": "Admin",
+    "area": "Assessments",
+    "screen": "Assessments › Review page",
+    "frames": "C14, C20",
+    "differs": "One file per submission, not two",
+    "why": "Decided"
+   },
+   {
+    "app": "Admin",
+    "area": "Assessments",
+    "screen": "Assessments area",
+    "frames": "C01–C20",
+    "differs": "Trainers have no Assessments area",
+    "why": "Decided"
+   },
+   {
+    "app": "Admin",
+    "area": "Certificates",
+    "screen": "Certificate templates › Template designer",
+    "frames": "C43, C44",
+    "differs": "No canvas (fields, Add field, Save as version N): a PDF preview and background upload only",
+    "why": "Decided"
+   },
+   {
+    "app": "Admin",
+    "area": "Certificates",
+    "screen": "Certificate templates › List",
+    "frames": "C39",
+    "differs": "No Export templates, Last changed filter or sort chevrons",
+    "why": "Needs data the app does not have yet"
+   },
+   {
+    "app": "Admin",
+    "area": "Certificates",
+    "screen": "Certificate templates › Course and rules",
+    "frames": "C45",
+    "differs": "\"Issue on approval\" is text, not a checkbox",
+    "why": "Decided"
+   },
+   {
+    "app": "Admin",
+    "area": "Certificates",
+    "screen": "Certificate templates › Template page",
+    "frames": "C43",
+    "differs": "Extra Settings and History tabs; Make active and Delete in the \"…\" menu; Make active always asks",
+    "why": "Not drawn in the design"
+   },
+   {
+    "app": "Admin",
+    "area": "Certificates",
+    "screen": "Certificates › Default certificate PDF",
+    "frames": "C43",
+    "differs": "Plain layout, fixed positions, no signature image, no SVG logo",
+    "why": "Designer to confirm"
+   },
+   {
+    "app": "Admin",
+    "area": "Certificates",
+    "screen": "Certificates › Certificate PDF",
+    "frames": "C43",
+    "differs": "Names in Indian scripts print as \"?\" (Latin with accents, Greek and Cyrillic print correctly since)",
+    "why": "To be fixed"
+   },
+   {
+    "app": "Admin",
+    "area": "Certificates",
+    "screen": "Certificates › Certificate page",
+    "frames": "C31",
+    "differs": "No Verifiable credential block",
+    "why": "Decided"
+   },
+   {
+    "app": "Admin",
+    "area": "Certificates",
+    "screen": "Certificates › Lists",
+    "frames": "C23, C24, C27",
+    "differs": "No Export learners or Export certificates",
+    "why": "Needs data the app does not have yet"
+   },
+   {
+    "app": "Admin",
+    "area": "Certificates",
+    "screen": "Certificates › Lists",
+    "frames": "C23, C24",
+    "differs": "No Status, Eligible since or Issued filters, More filters or tick column; To issue search does not match numbers",
+    "why": "Needs data the app does not have yet"
+   },
+   {
+    "app": "Admin",
+    "area": "Certificates",
+    "screen": "Certificates › Upload certificate",
+    "frames": "C27",
+    "differs": "The Upload dialog uses its own fields; an uploaded certificate is not counted on the learner's path",
+    "why": "Not drawn in the design"
+   },
+   {
+    "app": "Admin",
+    "area": "Courses",
+    "screen": "Courses › Course Details",
+    "frames": "Courses 02",
+    "differs": "Paid is not offered; a course already Paid shows Paid with a read-only fee",
+    "why": "Decided"
+   },
+   {
+    "app": "Admin",
+    "area": "Sessions and batches",
+    "screen": "Super admin sign-in, session expired",
+    "frames": "none",
+    "differs": "\"Your session has expired\" notice under \"For super admins.\"",
+    "why": "Designer to confirm"
+   }
+  ],
+  "confirm": [
+   "Payments › Payment page (071–087): A manual payment form instead of the hand-off to the payment provider: no Continue to the payment provider, no copy buttons; the provider's reference is our Payment ID",
+   "Payments › Earlier attempts (087): Shown as the event list, not the drawn table",
+   "Profile › Payments (044): \"How payment works\" uses our own words for manual payments",
+   "Payments › How to pay card (071): The academy's text is shown as written, with no formatting",
+   "Course › Knowledge check result (036, 063): Answer reasons are shown after a passed attempt (none after a failed one)",
+   "Course page (029): The chip shows the real status (Not Started), not the drawn \"In Progress\"",
+   "Sign-in, session expired (none): \"Your session has expired\" notice above the form",
+   "Settings › Services (30): Email reads \"In use\", not \"Simulated\" (the portal sends real email)",
+   "Settings › Services › How to pay (30): A plain text box (up to 2,000 characters) on \"Payments added in the portal\"",
+   "Settings › Services (30): \"Every message of the flow is sent to the learner by email\" is broader than what is sent (attendance changes and submit receipts are in-app only)",
+   "Learners › Profile, Assessment card (48): No \"Cannot continue\" reason while the next attempt is open (the frame conflicts with its tab)",
+   "Learners › Profile, stages (30, 31, 48, 50): The Training badge reads \"Attended\", not \"Confirmed\"; no badge after an assessment opened by hand",
+   "Certificates › Default certificate PDF (C43): Plain layout, fixed positions, no signature image, no SVG logo",
+   "Super admin sign-in, session expired (none): \"Your session has expired\" notice under \"For super admins.\""
+  ]
+ },
+ "triage": {
+  "as_of": "2026-12-18",
+  "time": "14:40",
+  "open": 44,
+  "decisions": {
+   "accepted": 14,
+   "needs_info": 2,
+   "not_accepted": 12,
+   "awaiting_update": 10,
+   "not_yet": 6
+  },
+  "history": {
+   "2026-12-18": 38
+  },
+  "lines": [
+   "Hourly review of reported issues started today. All open reports are reviewed in the first run."
+  ]
+ },
+ "updated": "2026-12-18",
+ "updated_time": "14:04",
  "pull_requests": {
   "days": {
    "2026-11-24": 2,
@@ -541,7 +979,8 @@
    "2026-12-14": 13,
    "2026-12-15": 2,
    "2026-12-16": 0,
-   "2026-12-17": 0
+   "2026-12-17": 4,
+   "2026-12-18": 42
   }
  },
  "milestones": [
@@ -591,8 +1030,8 @@
   9
  ],
  "ai_usage": {
-  "tokens": 7930453188,
-  "usd": 2978
+  "tokens": 8078646285,
+  "usd": 3040
  },
  "messages": {
   "days": {
@@ -619,38 +1058,21 @@
    "2026-12-14": 41,
    "2026-12-15": 27,
    "2026-12-16": 3,
-   "2026-12-17": 6
+   "2026-12-17": 31,
+   "2026-12-18": 42
   },
-  "instructions": 1350,
-  "questions": 629,
-  "approvals": 417,
+  "instructions": 1386,
+  "questions": 653,
+  "approvals": 424,
   "hours": [
-   76,
-   94
+   78,
+   97
   ]
  },
- "agents": 381,
+ "agents": 511,
  "code": {
   "tests": 2380,
-  "added": 362317,
-  "removed": 245678
- },
- "triage": {
-  "as_of": "2026-12-18",
-  "time": "14:40",
-  "open": 44,
-  "decisions": {
-   "accepted": 14,
-   "needs_info": 2,
-   "not_accepted": 12,
-   "awaiting_update": 10,
-   "not_yet": 6
-  },
-  "history": {
-   "2026-12-18": 38
-  },
-  "lines": [
-   "Hourly review of reported issues started today. All open reports are reviewed in the first run."
-  ]
+  "added": 441825,
+  "removed": 265849
  }
 }
