@@ -5,11 +5,11 @@
   "total": {
    "journeys": 78,
    "steps": 603,
-   "PASS": 563,
-   "FAIL": 3,
-   "other": 37,
-   "figma": 410,
-   "none": 193
+   "PASS": 598,
+   "FAIL": 0,
+   "other": 5,
+   "figma": 432,
+   "none": 171
   },
   "apps": [
    {
@@ -162,7 +162,7 @@
        "none": 3
       },
       "total": 10,
-      "pending": 4
+      "pending": 3
      },
      {
       "name": "Reset a forgotten password",
@@ -227,11 +227,11 @@
        "none": 6
       },
       "total": 8,
-      "pending": 4
+      "pending": 2
      },
      {
-      "name": "The signed-in shell and Sign Out",
-      "covers": "the sidebar or drawer, the account menu, the theme, the offline notice, and Sign Out",
+      "name": "The signed-in shell and Sign out",
+      "covers": "the sidebar or drawer, the account menu, the theme, the offline notice, and Sign out",
       "steps": [
        {
         "step": "Sign in",
@@ -240,7 +240,7 @@
         "design": "figma"
        },
        {
-        "step": "Collapse Sidebar, reload, Expand Sidebar",
+        "step": "Collapse sidebar, reload, Expand sidebar",
         "result": "PASS",
         "phone": "NOT RUN",
         "design": "figma"
@@ -270,7 +270,7 @@
         "design": "figma"
        },
        {
-        "step": "Sign Out",
+        "step": "Sign out",
         "result": "PASS",
         "phone": "NOT RUN",
         "design": "figma"
@@ -286,7 +286,7 @@
        "none": 1
       },
       "total": 7,
-      "pending": 4
+      "pending": 2
      }
     ]
    },
@@ -345,7 +345,7 @@
        "none": 0
       },
       "total": 6,
-      "pending": 6
+      "pending": 4
      },
      {
       "name": "Onboarding questions",
@@ -353,30 +353,30 @@
       "steps": [
        {
         "step": "Sign up and verify: goal",
-        "result": "NOT LOGGED",
+        "result": "PASS",
         "phone": "NOT RUN",
         "design": "none"
        },
        {
         "step": "Sign up and verify: products",
+        "result": "NOT LOGGED",
+        "phone": "NOT RUN",
+        "design": "none"
+       },
+       {
+        "step": "Step 1: choose a goal, Continue",
         "result": "PASS",
         "phone": "NOT RUN",
         "design": "figma"
        },
        {
-        "step": "Step 1: choose a goal, Next",
-        "result": "NOT LOGGED",
-        "phone": "NOT RUN",
-        "design": "none"
-       },
-       {
         "step": "Back keeps the choice",
-        "result": "NOT LOGGED",
+        "result": "PASS",
         "phone": "NOT RUN",
-        "design": "none"
+        "design": "figma"
        },
        {
-        "step": "Add a product, Next",
+        "step": "Add a product, Continue",
         "result": "PASS",
         "phone": "NOT RUN",
         "design": "none"
@@ -409,14 +409,14 @@
       "verdict": "partly",
       "design": "partly",
       "counts": {
-       "PASS": 6,
+       "PASS": 8,
        "FAIL": 0,
-       "other": 3,
-       "figma": 5,
-       "none": 4
+       "other": 1,
+       "figma": 6,
+       "none": 3
       },
       "total": 9,
-      "pending": 11
+      "pending": 3
      },
      {
       "name": "Help for signed-out visitors",
@@ -430,27 +430,27 @@
        },
        {
         "step": "Switch tabs",
-        "result": "NOT REACHED",
+        "result": "PASS",
         "phone": "NOT RUN",
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Open an answer",
-        "result": "NOT REACHED",
+        "result": "PASS",
         "phone": "NOT RUN",
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Search help for 'password'",
-        "result": "NOT REACHED",
+        "result": "PASS",
         "phone": "NOT RUN",
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Clear the search",
-        "result": "NOT REACHED",
+        "result": "PASS",
         "phone": "NOT RUN",
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Back to Sign In",
@@ -459,14 +459,14 @@
         "design": "figma"
        }
       ],
-      "verdict": "partly",
-      "design": "partly",
+      "verdict": "pass",
+      "design": "figma",
       "counts": {
-       "PASS": 2,
+       "PASS": 6,
        "FAIL": 0,
-       "other": 4,
-       "figma": 2,
-       "none": 4
+       "other": 0,
+       "figma": 6,
+       "none": 0
       },
       "total": 6,
       "pending": 2
@@ -534,7 +534,7 @@
        "none": 0
       },
       "total": 7,
-      "pending": 7
+      "pending": 3
      },
      {
       "name": "Browse courses",
@@ -578,15 +578,15 @@
        },
        {
         "step": "Notify me on an Available Soon course",
-        "result": "NOT REACHED",
+        "result": "PASS",
         "phone": "NOT RUN",
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Reload: still on, then turn it off",
-        "result": "NOT REACHED",
+        "result": "PASS",
         "phone": "NOT RUN",
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Open the first course",
@@ -601,21 +601,21 @@
         "design": "figma"
        }
       ],
-      "verdict": "partly",
-      "design": "partly",
+      "verdict": "pass",
+      "design": "figma",
       "counts": {
-       "PASS": 8,
+       "PASS": 10,
        "FAIL": 0,
-       "other": 2,
-       "figma": 8,
-       "none": 2
+       "other": 0,
+       "figma": 10,
+       "none": 0
       },
       "total": 10,
-      "pending": 8
+      "pending": 4
      },
      {
       "name": "My Courses",
-      "covers": "the empty state, or the enrolled list with Resume Course",
+      "covers": "the empty state, or the two tabs of enrolled courses with Resume Course",
       "steps": [
        {
         "step": "Sign in",
@@ -674,7 +674,7 @@
      },
      {
       "name": "Course page and enrolment",
-      "covers": "the syllabus, Start Course, the stored enrolment, and its notification",
+      "covers": "the syllabus, Enroll for Free, Start Course, the stored enrolment, and its notification",
       "steps": [
        {
         "step": "Sign in",
@@ -735,7 +735,7 @@
        "none": 0
       },
       "total": 8,
-      "pending": 11
+      "pending": 5
      },
      {
       "name": "Lesson player",
@@ -796,7 +796,7 @@
         "design": "figma"
        },
        {
-        "step": "Back to Course, then sign out",
+        "step": "Back to the course, then sign out",
         "result": "PASS",
         "phone": "NOT RUN",
         "design": "figma"
@@ -812,7 +812,7 @@
        "none": 1
       },
       "total": 10,
-      "pending": 7
+      "pending": 4
      },
      {
       "name": "Knowledge check",
@@ -871,7 +871,7 @@
        "none": 0
       },
       "total": 7,
-      "pending": 13
+      "pending": 6
      },
      {
       "name": "Practice exercise",
@@ -936,7 +936,7 @@
        "none": 0
       },
       "total": 8,
-      "pending": 10
+      "pending": 3
      },
      {
       "name": "Course results",
@@ -989,7 +989,7 @@
        "none": 0
       },
       "total": 6,
-      "pending": 11
+      "pending": 5
      }
     ]
    },
@@ -1042,11 +1042,11 @@
        "none": 3
       },
       "total": 5,
-      "pending": 7
+      "pending": 3
      },
      {
       "name": "Notifications",
-      "covers": "the bell, the page, its three filters, Mark as Read, and Mark All as Read",
+      "covers": "the bell and its panel, the page, its three filters, Mark as Read, and Mark All as Read",
       "steps": [
        {
         "step": "Sign in",
@@ -1101,7 +1101,7 @@
        "none": 2
       },
       "total": 7,
-      "pending": 10
+      "pending": 4
      },
      {
       "name": "Profile",
@@ -1114,7 +1114,7 @@
         "design": "figma"
        },
        {
-        "step": "Open Profile from the account menu",
+        "step": "Open Profile from the account menu, then Details",
         "result": "PASS",
         "phone": "NOT RUN",
         "design": "figma"
@@ -1132,7 +1132,7 @@
         "design": "figma"
        },
        {
-        "step": "Theme Dark, reload, then Light",
+        "step": "Settings tab: theme Dark, reload, then Light",
         "result": "PASS",
         "phone": "NOT RUN",
         "design": "figma"
@@ -1144,7 +1144,7 @@
         "design": "figma"
        },
        {
-        "step": "Change learning preferences, Save",
+        "step": "Details tab: change learning preferences, Save",
         "result": "PASS",
         "phone": "NOT RUN",
         "design": "figma"
@@ -1178,7 +1178,7 @@
        "none": 1
       },
       "total": 10,
-      "pending": 15
+      "pending": 6
      }
     ]
    },
@@ -1188,7 +1188,7 @@
     "journeys": [
      {
       "name": "Certificates (none yet)",
-      "covers": "the locked or empty state and the path summary",
+      "covers": "the locked state, the current step and the preview",
       "steps": [
        {
         "step": "Sign in",
@@ -1203,7 +1203,7 @@
         "design": "figma"
        },
        {
-        "step": "The locked or empty state",
+        "step": "The locked state",
         "result": "PASS",
         "phone": "NOT RUN",
         "design": "figma"
@@ -1225,7 +1225,7 @@
        "none": 0
       },
       "total": 4,
-      "pending": 11
+      "pending": 4
      },
      {
       "name": "Playground",
@@ -1266,7 +1266,7 @@
        "none": 1
       },
       "total": 4,
-      "pending": 7
+      "pending": 3
      }
     ]
    },
@@ -1280,61 +1280,61 @@
       "steps": [
        {
         "step": "Open /platform signed out",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Submit the empty form",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Sign in with an address that has no account",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Sign in as …",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
         "design": "none"
        },
        {
         "step": "Reload: still signed in",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
         "design": "none"
        },
        {
         "step": "Sign out",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Sign in again with the authenticator code",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
         "design": "none"
        },
        {
         "step": "Sign out again",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        }
       ],
-      "verdict": "none",
-      "design": "none",
+      "verdict": "pass",
+      "design": "partly",
       "counts": {
-       "PASS": 0,
+       "PASS": 8,
        "FAIL": 0,
-       "other": 8,
-       "figma": 0,
-       "none": 8
+       "other": 0,
+       "figma": 5,
+       "none": 3
       },
       "total": 8,
       "pending": 0
@@ -1345,52 +1345,52 @@
       "steps": [
        {
         "step": "Sign in as the run's super admin",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
         "design": "none"
        },
        {
         "step": "Find academy academy in the Academies list",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
         "design": "none"
        },
        {
         "step": "Open academy",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Open Settings from the sidebar",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Open Academy setup",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
         "design": "none"
        },
        {
         "step": "Sign out",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        }
       ],
-      "verdict": "none",
-      "design": "none",
+      "verdict": "pass",
+      "design": "partly",
       "counts": {
-       "PASS": 0,
+       "PASS": 6,
        "FAIL": 0,
-       "other": 6,
-       "figma": 0,
-       "none": 6
+       "other": 0,
+       "figma": 3,
+       "none": 3
       },
       "total": 6,
-      "pending": 0
+      "pending": 2
      },
      {
       "name": "Admins",
@@ -1398,31 +1398,31 @@
       "steps": [
        {
         "step": "Sign in as the run's super admin",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
         "design": "none"
        },
        {
         "step": "Open Admins from the sidebar",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
         "design": "none"
        },
        {
         "step": "Sign out",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        }
       ],
-      "verdict": "none",
-      "design": "none",
+      "verdict": "pass",
+      "design": "partly",
       "counts": {
-       "PASS": 0,
+       "PASS": 3,
        "FAIL": 0,
-       "other": 3,
-       "figma": 0,
-       "none": 3
+       "other": 0,
+       "figma": 1,
+       "none": 2
       },
       "total": 3,
       "pending": 0
@@ -1433,46 +1433,46 @@
       "steps": [
        {
         "step": "Sign in as the run's super admin",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
         "design": "none"
        },
        {
         "step": "Open academy's Courses from the sidebar",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Switch to the status tab",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
         "design": "none"
        },
        {
         "step": "Back to All Courses, open the first course",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Sign out",
-        "result": "NOT RUN",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        }
       ],
-      "verdict": "none",
-      "design": "none",
+      "verdict": "pass",
+      "design": "partly",
       "counts": {
-       "PASS": 0,
+       "PASS": 5,
        "FAIL": 0,
-       "other": 5,
-       "figma": 0,
-       "none": 5
+       "other": 0,
+       "figma": 3,
+       "none": 2
       },
       "total": 5,
-      "pending": 0
+      "pending": 3
      }
     ]
    },
@@ -1791,7 +1791,7 @@
        "none": 12
       },
       "total": 15,
-      "pending": 7
+      "pending": 2
      },
      {
       "name": "Features",
@@ -2052,41 +2052,41 @@
         "design": "figma"
        },
        {
-        "step": "Second view: Cancel, and the trainer is still on the team",
+        "step": "Second view: Close, and the trainer is still on the team",
         "result": "PASS",
         "phone": null,
         "design": "figma"
        },
        {
         "step": "Team › Remove the trainer, whose batches are all over or cancelled",
-        "result": "FAIL",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "Second view: the team and GET academy admins no longer list the trainer",
-        "result": "NOT REACHED",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        },
        {
         "step": "The trainer's view: no academy, and its Home is Page not found",
-        "result": "NOT REACHED",
+        "result": "PASS",
         "phone": null,
         "design": "none"
        }
       ],
-      "verdict": "fail",
+      "verdict": "pass",
       "design": "partly",
       "counts": {
-       "PASS": 5,
-       "FAIL": 1,
-       "other": 2,
-       "figma": 4,
-       "none": 4
+       "PASS": 8,
+       "FAIL": 0,
+       "other": 0,
+       "figma": 6,
+       "none": 2
       },
       "total": 8,
-      "pending": 4
+      "pending": 3
      }
     ]
    },
@@ -2310,7 +2310,7 @@
        "none": 0
       },
       "total": 8,
-      "pending": 3
+      "pending": 2
      },
      {
       "name": "Making a course Active",
@@ -2393,7 +2393,7 @@
        "none": 2
       },
       "total": 11,
-      "pending": 4
+      "pending": 3
      },
      {
       "name": "Importing a course file with the CLI",
@@ -2481,7 +2481,7 @@
        "none": 1
       },
       "total": 4,
-      "pending": 3
+      "pending": 2
      },
      {
       "name": "A course's certification (CLI)",
@@ -2688,7 +2688,7 @@
        "none": 1
       },
       "total": 12,
-      "pending": 4
+      "pending": 0
      },
      {
       "name": "Signing up from an invitation",
@@ -2735,7 +2735,7 @@
        "none": 2
       },
       "total": 5,
-      "pending": 4
+      "pending": 1
      },
      {
       "name": "A learner completes the certified course",
@@ -2772,7 +2772,7 @@
         "design": "figma"
        },
        {
-        "step": "Continue to Certification: the path opens with Payment Not Paid",
+        "step": "Continue to Certification: the path opens with Awaiting payment",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -2802,7 +2802,7 @@
         "design": "figma"
        },
        {
-        "step": "Role: Continue to Certification, Payment Not Paid",
+        "step": "Role: Continue to Certification, Awaiting payment",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -2824,7 +2824,7 @@
        "none": 3
       },
       "total": 12,
-      "pending": 10
+      "pending": 3
      },
      {
       "name": "Sending a new verification code to a learner",
@@ -2889,7 +2889,7 @@
        "none": 1
       },
       "total": 8,
-      "pending": 7
+      "pending": 5
      }
     ]
    },
@@ -2914,13 +2914,13 @@
         "design": "figma"
        },
        {
-        "step": "Send Payment Details empty, then a .txt proof, are refused",
+        "step": "Submit Payment empty, then a .txt proof, are refused",
         "result": "PASS",
         "phone": null,
         "design": "figma"
        },
        {
-        "step": "Send the payment details with a PDF receipt",
+        "step": "Send the proof of payment with a PDF receipt",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -2938,13 +2938,13 @@
         "design": "none"
        },
        {
-        "step": "Admin: To approve lists it Pending payment approval",
+        "step": "Admin: To approve lists it, with how long it has waited",
         "result": "PASS",
         "phone": null,
         "design": "figma"
        },
        {
-        "step": "Admin: the payment page, Where the learner is, and Open proof",
+        "step": "Admin: the payment page, its details with the learner's stage, and Open proof",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -2966,7 +2966,7 @@
        "none": 1
       },
       "total": 9,
-      "pending": 25
+      "pending": 7
      },
      {
       "name": "Audit log",
@@ -3078,7 +3078,7 @@
        "none": 0
       },
       "total": 7,
-      "pending": 6
+      "pending": 2
      },
      {
       "name": "Reports",
@@ -3174,7 +3174,7 @@
         "design": "figma"
        },
        {
-        "step": "Where the learner is: Rejected, waiting for the learner",
+        "step": "After a reload: Rejected, with the reason and the note the learner reads",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -3192,13 +3192,13 @@
         "design": "figma"
        },
        {
-        "step": "Learner: the payment page says it failed, with the reason and the note",
+        "step": "Learner: the payment page says it was rejected, with the reason and the note",
         "result": "PASS",
         "phone": null,
         "design": "figma"
        },
        {
-        "step": "Learner: Send Again with a new proof",
+        "step": "Learner: Resubmit Payment with a new proof",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -3220,7 +3220,7 @@
        "none": 0
       },
       "total": 9,
-      "pending": 22
+      "pending": 7
      },
      {
       "name": "Approving a payment, and adding one",
@@ -3233,13 +3233,13 @@
         "design": "figma"
        },
        {
-        "step": "Second view: Where the learner is reads Booking, Awaiting booking",
+        "step": "Second view: Payment approved, Stage: Booking, and the mail",
         "result": "PASS",
         "phone": null,
         "design": "figma"
        },
        {
-        "step": "Learner: Your payment has been confirmed, Book Training Slot",
+        "step": "Learner: the payment is approved, Book Training Batch",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -3297,7 +3297,7 @@
        "none": 0
       },
       "total": 10,
-      "pending": 22
+      "pending": 11
      },
      {
       "name": "Exporting and importing payments",
@@ -3350,7 +3350,7 @@
        "none": 0
       },
       "total": 6,
-      "pending": 8
+      "pending": 5
      }
     ]
    },
@@ -3486,7 +3486,7 @@
        "none": 0
       },
       "total": 8,
-      "pending": 8
+      "pending": 1
      },
      {
       "name": "The Batches and Sessions lists",
@@ -3533,7 +3533,7 @@
        "none": 0
       },
       "total": 5,
-      "pending": 4
+      "pending": 2
      },
      {
       "name": "Exporting and importing batches",
@@ -3633,20 +3633,20 @@
        "none": 1
       },
       "total": 6,
-      "pending": 9
+      "pending": 3
      },
      {
-      "name": "Booking a training slot as a learner",
+      "name": "Booking a training batch as a learner",
       "covers": "",
       "steps": [
        {
-        "step": "Training: choose batch B's day and slot",
+        "step": "Training: choose batch B",
         "result": "PASS",
         "phone": null,
         "design": "figma"
        },
        {
-        "step": "Book Training Slot",
+        "step": "Book Training Batch",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -3680,7 +3680,7 @@
        "none": 0
       },
       "total": 5,
-      "pending": 10
+      "pending": 2
      },
      {
       "name": "Running a session as the trainer",
@@ -3759,7 +3759,7 @@
         "design": "figma"
        },
        {
-        "step": "Learner: after the call, no Joining details; each session Attended",
+        "step": "Learner: after the call, no Joining details; the attendance is being confirmed",
         "result": "PASS",
         "phone": null,
         "design": "none"
@@ -3775,7 +3775,7 @@
        "none": 2
       },
       "total": 13,
-      "pending": 2
+      "pending": 1
      },
      {
       "name": "Confirming attendance",
@@ -3807,12 +3807,12 @@
        },
        {
         "step": "Second view: batch A Completed, the learner Training complete",
-        "result": "FAIL",
+        "result": "PASS",
         "phone": null,
-        "design": "none"
+        "design": "figma"
        },
        {
-        "step": "Learner: Training Complete",
+        "step": "Learner: Training complete",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -3831,22 +3831,22 @@
        },
        {
         "step": "Before the confirm, the ended sessions waited as Attendance to confirm, not Completed",
-        "result": "FAIL",
+        "result": "PASS",
         "phone": null,
         "design": "none"
        }
       ],
-      "verdict": "fail",
+      "verdict": "pass",
       "design": "partly",
       "counts": {
-       "PASS": 7,
-       "FAIL": 2,
+       "PASS": 9,
+       "FAIL": 0,
        "other": 0,
-       "figma": 7,
-       "none": 2
+       "figma": 8,
+       "none": 1
       },
       "total": 9,
-      "pending": 17
+      "pending": 10
      }
     ]
    },
@@ -3865,7 +3865,7 @@
         "design": "figma"
        },
        {
-        "step": "The page is Open with the deadline and the brief",
+        "step": "The page reads Assessment open, with the deadline and the brief",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -3889,7 +3889,7 @@
         "design": "figma"
        },
        {
-        "step": "Submit Assessment: Under Review, editing locked",
+        "step": "Submit Assessment: We're reviewing your work, editing locked",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -3901,7 +3901,7 @@
         "design": "figma"
        },
        {
-        "step": "Second view: the path's Assessment step reads Under Review",
+        "step": "Second view: the path's Assessment step is submitted",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -3923,7 +3923,7 @@
        "none": 0
       },
       "total": 9,
-      "pending": 8
+      "pending": 2
      },
      {
       "name": "Reviewing assessments",
@@ -3960,7 +3960,7 @@
         "design": "figma"
        },
        {
-        "step": "Learner: Changes Needed with the feedback, the mail",
+        "step": "Learner: Changes requested with the feedback, the mail",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -3984,7 +3984,7 @@
         "design": "figma"
        },
        {
-        "step": "Second view: learner reads Attempt 2 is open with the reason; the mail",
+        "step": "Second view: learner reads Your last attempt was rejected. Attempt 2 is open, with the reason; the mail",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -4030,7 +4030,7 @@
        "none": 3
       },
       "total": 15,
-      "pending": 10
+      "pending": 3
      },
      {
       "name": "Assessment exceptions",
@@ -4055,7 +4055,7 @@
         "design": "figma"
        },
        {
-        "step": "Learner: Assessment not approved, Every attempt is used; the mail",
+        "step": "Learner: Your assessment was rejected, every attempt is used; the mail",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -4079,7 +4079,7 @@
         "design": "figma"
        },
        {
-        "step": "Learner: before the deadline there is no Request Extension",
+        "step": "Learner: before the deadline there is no Request More Time",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -4101,7 +4101,7 @@
        "none": 1
       },
       "total": 9,
-      "pending": 11
+      "pending": 4
      }
     ]
    },
@@ -4150,7 +4150,7 @@
         "design": "figma"
        },
        {
-        "step": "Second view: learner's Certificates page, the PDF, the mail",
+        "step": "Second view: learner's Certificate page, the PDF, the mail",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -4178,7 +4178,7 @@
        "none": 1
       },
       "total": 9,
-      "pending": 10
+      "pending": 3
      },
      {
       "name": "Looking after an issued certificate",
@@ -4197,7 +4197,7 @@
         "design": "figma"
        },
        {
-        "step": "Learner: This certificate was revoked, no download; the mail",
+        "step": "Learner: This certificate has been revoked, no download; the mail",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -4297,7 +4297,7 @@
        "none": 0
       },
       "total": 17,
-      "pending": 9
+      "pending": 2
      }
     ]
    },
@@ -4356,7 +4356,7 @@
        "none": 0
       },
       "total": 6,
-      "pending": 2
+      "pending": 1
      },
      {
       "name": "The Learners list and Learner progress",
@@ -4427,7 +4427,7 @@
        "none": 2
       },
       "total": 9,
-      "pending": 2
+      "pending": 0
      },
      {
       "name": "A learner's profile",
@@ -4498,7 +4498,7 @@
        "none": 1
       },
       "total": 9,
-      "pending": 21
+      "pending": 15
      },
      {
       "name": "Blocking, archiving and restoring a learner",
@@ -4563,7 +4563,7 @@
        "none": 5
       },
       "total": 8,
-      "pending": 7
+      "pending": 5
      },
      {
       "name": "Moving a booking and deciding rebooking requests",
@@ -4654,7 +4654,7 @@
         "design": "none"
        },
        {
-        "step": "Learner3: Rebooking Approved › choose batch B › Book New Slot",
+        "step": "Learner3: Rebooking Approved › choose batch B › Book New Batch",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -4688,7 +4688,7 @@
        "none": 8
       },
       "total": 18,
-      "pending": 17
+      "pending": 8
      },
      {
       "name": "Cancelling a session",
@@ -4735,7 +4735,7 @@
        "none": 3
       },
       "total": 5,
-      "pending": 7
+      "pending": 2
      },
      {
       "name": "Cancelling and deleting a batch",
@@ -4794,7 +4794,7 @@
        "none": 4
       },
       "total": 7,
-      "pending": 7
+      "pending": 1
      },
      {
       "name": "Deleting a course",
@@ -4844,17 +4844,17 @@
       "pending": 3
      },
      {
-      "name": "Help and Support",
+      "name": "Help and support",
       "covers": "",
       "steps": [
        {
-        "step": "Sidebar › Help and Support",
+        "step": "Sidebar › Help and support",
         "result": "PASS",
         "phone": null,
         "design": "figma"
        },
        {
-        "step": "The help answers (journey 24)",
+        "step": "The help answers",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -4888,7 +4888,7 @@
        "none": 1
       },
       "total": 5,
-      "pending": 7
+      "pending": 4
      },
      {
       "name": "Managing admins",
@@ -4913,7 +4913,7 @@
         "design": "none"
        },
        {
-        "step": "Trainer: journey 4 again (one-time password, new password, new authenticator)",
+        "step": "Trainer: first sign-in again (one-time password, new password, new authenticator)",
         "result": "PASS",
         "phone": null,
         "design": "figma"
@@ -5050,10 +5050,10 @@
  },
  "design_alignment": {
   "counts": {
-   "To be fixed": 177,
-   "Designer to confirm": 13,
-   "Needs data or an API": 63,
-   "Planned for later": 37
+   "To be fixed": 52,
+   "Designer to confirm": 12,
+   "Needs data or an API": 66,
+   "Planned for later": 36
   },
   "groups": {
    "To be fixed": [
@@ -5066,182 +5066,25 @@
     },
     {
      "app": "Learner app",
-     "screen": "Training, locked",
-     "frames": "v3Learner 022, 030, 079",
-     "file": "Learner",
-     "text": "\"Live, instructor-led, online.\"; frame \"Live, instructor-led and online.\" (the other Training headers now read \"… and online.\"). Still open: a locked Training page has no sessions, so its line is the academy's own session format text (\"Live, instructor-led, online\" in the sample academy) with \". Each session lasts 3 hours.\". Following the frame needs the certification's session mode in the API, or the academy changing its text."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Assessment page, deadline",
-     "frames": "v3Learner 109, 110, 111",
-     "file": "Learner",
-     "text": "The deadline is at the opening time 14 days on (\"Saturday 2 January 2027, 6:28 pm\"); the frame draws the end of the day, \"11:59 pm IST\". Needs a decision on whose day ends it (the learner's profile zone or the academy's) and whether extended and resubmission deadlines round too; the server sets the deadline."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Dashboard, under review",
-     "frames": "v3Learner 117",
-     "file": "Learner",
-     "text": "The eyebrow is a white pill \"With the Team\" 13/600 and there is no Usual wait panel; frame eyebrow text \"With the Inji Team\" SemiBold 12 #bcc7f1 with no pill. Waits for P6-7 (the Dashboard hero)."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Certification Path, certificate issued",
-     "frames": "v3Learner 121",
-     "file": "Learner",
-     "text": "The Congratulations box #fff4ec r12 and the step markers orange (frame green box, markers in per-step gradient colours); history lines Revoked / Restored / Reissued, which no frame draws."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Profile opens on Details",
-     "frames": "v3Learner 123",
-     "file": "Learner",
-     "text": "/learn/profile opens on Details; the frame selects Overview."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Assessment, open: Repository link",
-     "frames": "v3Learner 109, 125",
-     "file": "Learner",
-     "text": "No icon in the field; the frame draws a 20 link icon at its left (pad 40). The icon set has no link icon."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Assessment, Changes Needed: Earlier submissions",
-     "frames": "v3Learner 125",
-     "file": "Learner",
-     "text": "One card with every round open and the heading inside it; the frame puts \"Earlier submissions and feedback\" SemiBold 17 above the card, each round a closed accordion (Bold 15 title, the sent date, the status, a chevron)."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Learn shell: Collapse Sidebar",
-     "frames": "Dashboard / Loading; Dashboard / Could not load; Dashboard / The first visit; Dashboard / No course yet; Dashboard / A course in progress; Dashboard / Payment approved, a batch to book; Dashboard / The assessment is open; Dashboard / Certificate issued; Dashboard / Offline; The account menu",
+     "screen": "Signed out",
+     "frames": "Sign out / Signed out at once",
      "file": "Sign-in and learner dashboard",
-     "text": "\"Collapse Sidebar\"; every current learner file has \"Collapse sidebar\". visual: letter case, which the comparison folds, seen on capture-dashboard-as-in-progress/03-dashboard-loading.png.",
+     "text": "The heading reads \"Sign In\" (frame \"Sign in\"), as on the sign-in page. visual: letter case, which the comparison folds.",
      "journeys": [
+      "Find your academy",
       "Sign in and sign out",
       "Reset a forgotten password",
-      "The signed-in shell and Sign Out",
+      "The signed-in shell and Sign out",
       "Create an account",
       "Onboarding questions",
       "Dashboard",
       "Browse courses",
+      "My Courses",
       "Course page and enrolment",
+      "Lesson player",
       "Knowledge check",
       "Practice exercise",
       "Course results",
-      "My Progress",
-      "Notifications",
-      "Profile",
-      "Certificates (none yet)",
-      "Playground",
-      "Status",
-      "Signing up from an invitation",
-      "A learner completes the certified course",
-      "Sending a new verification code to a learner",
-      "Looking after an issued certificate"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Dashboard once enrolled: two columns",
-     "frames": "Dashboard / A course in progress; Dashboard / Payment approved, a batch to book; Dashboard / The assessment is open; Dashboard / Certificate issued; Dashboard / Offline",
-     "file": "Sign-in and learner dashboard",
-     "text": "Two columns: the 728 main column and a 360 rail (Your profile, Latest notifications with its rows, View All Notifications, Your learning with View My Progress and its tiles, This week with Set a Weekly Goal); the frames draw one column. visual: the columns, seen on capture-dashboard-as-in-progress/05-dashboard-offline.png.",
-     "journeys": [
-      "Dashboard",
-      "Knowledge check",
-      "Practice exercise",
-      "Course results",
-      "My Progress",
-      "Notifications",
-      "Profile",
-      "Certificates (none yet)",
-      "Playground",
-      "Status"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Dashboard: certification path card",
-     "frames": "Dashboard / A course in progress; Dashboard / Payment approved, a batch to book; Dashboard / The assessment is open; Dashboard / Certificate issued; Dashboard / Offline",
-     "file": "Sign-in and learner dashboard",
-     "text": "\"Your certification path\" sits above \"Your courses\"; the frames put it below. visual: order, seen on capture-dashboard/02-dashboard.png.",
-     "journeys": [
-      "Dashboard",
-      "Knowledge check",
-      "Practice exercise",
-      "Course results",
-      "My Progress",
-      "Notifications",
-      "Profile",
-      "Certificates (none yet)",
-      "Playground",
-      "Status"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Dashboard, loading",
-     "frames": "Dashboard / Loading",
-     "file": "Sign-in and learner dashboard",
-     "text": "The first skeleton card is a dark hero block with 4 bars (frame: a white card with 6 bars); the left column has the hero and one card (frame: two white cards). visual: seen on capture-dashboard-as-in-progress/03-dashboard-loading.png."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Dashboard, could not load",
-     "frames": "Dashboard / Could not load",
-     "file": "Sign-in and learner dashboard",
-     "text": "An inline danger card \"We couldn't load your progress. Try again.\", \"Something went wrong\" and a Try again link; the frame draws a centred error page with an icon, \"This page could not be shown\", a body text and Try Again and Go to Dashboard. The page header \"Dashboard\" with the date line and the rail (Your profile, Latest notifications) stay; the frame has neither. visual: the layout, seen on capture-dashboard/04-dashboard-could-not-load.png."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Dashboard, first visit",
-     "frames": "Dashboard / The first visit",
-     "file": "Sign-in and learner dashboard",
-     "text": "The H1 is \"Dashboard\" with the date line (frame \"Good morning, Asha\"); the hero adds Complete Profile; a \"How certification works\" card follows Recommended, with five steps and Payment (\"Payment opens after you complete a free course.\") when the certification has a fee.",
-     "journeys": [
-      "Sign in and sign out",
-      "Reset a forgotten password",
-      "The signed-in shell and Sign Out",
-      "Create an account",
-      "Onboarding questions",
-      "Browse courses",
-      "Course page and enrolment",
-      "Signing up from an invitation",
-      "A learner completes the certified course",
-      "Sending a new verification code to a learner",
-      "Looking after an issued certificate"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Dashboard, no course yet",
-     "frames": "Dashboard / No course yet",
-     "file": "Sign-in and learner dashboard",
-     "text": "The H1 is \"Dashboard\" with the date line (frame \"Good morning, Asha\"); the hero adds Complete Profile; a \"How certification works\" card follows Recommended."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Dashboard, course in progress",
-     "frames": "Dashboard / A course in progress",
-     "file": "Sign-in and learner dashboard",
-     "text": "The hero adds \"1 of 16 lessons complete\"; the list is titled \"Your courses\" (frame \"In progress\"); no \"Finish Inji 101 to open the optional certificate path.\" line, and a \"How certification works\" card in its place when the course leads to a certification.",
-     "journeys": [
-      "Dashboard",
-      "Knowledge check",
-      "Practice exercise",
-      "Course results"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Dashboard, payment approved, training to book",
-     "frames": "Dashboard / Payment approved, a batch to book",
-     "file": "Sign-in and learner dashboard",
-     "text": "\"Book your training slot\" and Book Training Slot (frame \"batch\"); \"Your payment has been confirmed. You can now book your training slot.\", or only its second sentence on a free path (frame \"Your payment is approved. You can now book your training batch.\"); path chips \"Completed\" and \"Confirmed\" with dates (frame \"Course completed\", \"Payment approved\"), and \"Your Turn\" and \"Locked\" on the steps ahead (frame \"Not open yet\").",
-     "journeys": [
       "My Progress",
       "Notifications",
       "Profile",
@@ -5251,274 +5094,48 @@
     },
     {
      "app": "Learner app",
-     "screen": "Dashboard, certificate issued",
-     "frames": "Dashboard / Certificate issued",
+     "screen": "Dashboard: small parts",
+     "frames": "Dashboard / A course in progress; Dashboard / Payment approved, a batch to book; Dashboard / The assessment is open; Dashboard / Certificate issued",
      "file": "Sign-in and learner dashboard",
-     "text": "\"Credential ID:\" (frame \"Certificate number:\"); View Certificate is an outlined button on its own row (frame: a link beside Share); path chips \"Completed\", \"Confirmed\", \"Approved\", \"Issued\" and \"No Action Needed\" (frame \"Course completed\" … \"Certificate issued\").",
+     "text": "visual: seen beside the frames by the builder. \"45%\" stands beside the hero's progress bar, and an icon stands before the eyebrow; the frames draw neither. The course in progress offers View Course (frame Resume Course). A completed course's bar reads \"Completed\" (frame \"Course completed\"). Share has a glass fill.",
      "journeys": [
+      "Dashboard",
+      "Knowledge check",
+      "Practice exercise",
+      "Course results",
+      "My Progress",
+      "Notifications",
+      "Profile",
+      "Certificates (none yet)",
+      "Playground",
       "Status"
      ]
     },
     {
      "app": "Learner app",
-     "screen": "Offline notice",
-     "frames": "Dashboard / Offline",
+     "screen": "Learner app: letter case and one-word labels",
+     "frames": "Verify your email address / Code sent; Browse courses; My courses / A completed course; A course / In progress, the outline; Knowledge check / Results; My progress / A course in progress",
      "file": "Sign-in and learner dashboard",
-     "text": "No wifi-off icon (its space is left blank); the whole text is bold, where the frame makes only \"You're offline.\" bold. visual: seen on capture-dashboard-as-in-progress/05-dashboard-offline.png."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Signed out",
-     "frames": "Sign out / Signed out at once",
-     "file": "Sign-in and learner dashboard",
-     "text": "Not built: no \"You have signed out.\"; the app has no signed-out state, and Sign Out opens the plain sign-in page, so no page carries this key. Sign In (frame \"Sign in\"); the language select above the heading."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Create your account, what is missing: field problems",
-     "frames": "Create your account / What is missing",
-     "file": "Sign-in and learner dashboard",
-     "text": "\"Enter your full name.\" (frame \"Enter your full name as it will appear on your certificate.\"), \"Choose a country or region.\" (frame \"Choose your country or region.\"), \"Accept the terms of use and privacy notice to continue.\" (frame \"Tick the box to agree before you create your account.\").",
+     "text": "visual: letter case, which the comparison folds. \"Resend code in 30 seconds\" (frame \"Resend Code in 18 Seconds\"), \"Browse Courses\", \"Available Soon\", \"Not Started\", \"Below Pass Mark\" and \"My Progress\" (frames \"Browse courses\", \"Available soon\", \"Not started\", \"Below pass mark\", \"My progress\"). A finished module reads \"Completed\" on the course page and in the player's outline (frames \"Done\").",
      "journeys": [
-      "Create an account"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Create your account from a link that does not work",
-     "frames": "Invitation link not recognised",
-     "file": "Sign-in and learner dashboard",
-     "text": "The sign-up form, with the notice \"This invitation link does not work any more. Ask the academy for a new one, or create an account here.\" above it; the frame draws a page of its own, \"We don't recognise this invitation link\", \"Check that you copied the whole link from the email, or create an account without it.\" and Create Account, with no form. visual: the layout, seen on capture-sign-up/02-invitation-link-not-working.png.",
-     "journeys": [
-      "Signing up from an invitation"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Breadcrumb",
-     "frames": "A course / Before enrolling; A course / Enrolled; A course / In progress; Browse courses; Browse courses / A search; Browse courses / Nothing found; Course completed; Knowledge check / Results; Lesson / Knowledge check; Lesson / Reading; Lesson / Video; My courses / A completed course; My courses / A course in progress; My courses / Nothing enrolled yet; My progress / A course in progress; My progress / Nothing to show yet; Practice exercise / A draft; Practice exercise / Sent; Practice exercise / To do; Practice exercise / What is missing",
-     "file": "Courses and learning",
-     "text": "No \"Home / Courses / …\" trail: a course page and the exercise show a My Courses link (Browse Courses when the course was opened from Browse), the player Back to Course, My Courses, Browse and My Progress nothing. Every frame of the file draws the trail.",
-     "journeys": [
-      "Find your academy",
+      "Create an account",
       "Browse courses",
       "My Courses",
       "Course page and enrolment",
-      "Lesson player",
       "Knowledge check",
-      "Practice exercise",
+      "A learner completes the certified course",
+      "Sending a new verification code to a learner"
+     ]
+    },
+    {
+     "app": "Learner app",
+     "screen": "Course completed: the marker of the current step",
+     "frames": "Course completed, with the ask for feedback; Course completed / Feedback sent",
+     "file": "Courses and learning",
+     "text": "visual: in Your certification path, the marker of the current step is orange (#d43d00), or red after a payment is rejected. These frames draw Payment in amber (#fabb00), the colour of its status. The Dashboard's frames draw orange, as the app does.",
+     "journeys": [
+      "Course results",
       "A learner completes the certified course"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "My Courses: tabs and the completed card",
-     "frames": "My courses / A completed course; My courses / A course in progress",
-     "file": "Courses and learning",
-     "text": "Tabs \"In Progress\" and \"Completed\" (frames \"Course in progress\", \"Course completed\"); a completed course's card has no \"20 of 20 lessons complete\" and no Continue to Certification (frame 30).",
-     "journeys": [
-      "My Courses"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Browse Courses, nothing found",
-     "frames": "Browse courses / Nothing found",
-     "file": "Courses and learning",
-     "text": "\"No courses match your search.\"; frame 04 draws \"No matching courses\" and \"Try another word or clear the search.\"",
-     "journeys": [
-      "Browse courses"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "A course, before enrolling",
-     "frames": "A course / Before enrolling",
-     "file": "Courses and learning",
-     "text": "The progress panel \"Your progress\", \"0 of 20 lessons complete\", \"You're ready to start …\" with Start Course; frame 06 draws \"Start this course\" with Enroll for Free, and the hints \"Enroll in this course to open its lessons.\" and \"Enroll to open the exercise\", which the page lacks.",
-     "journeys": [
-      "Browse courses",
-      "Course page and enrolment"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "A course, enrolled",
-     "frames": "A course / Enrolled; A course / In progress",
-     "file": "Courses and learning",
-     "text": "The status chip \"In Progress\" (frames 07 and 09 \"Course in progress\"), and no line \"Lessons are completed in order. Next to complete: Lesson N, …\"."
-    },
-    {
-     "app": "Learner app",
-     "screen": "The player: a lesson already done",
-     "frames": "Knowledge check / Results; Lesson / Knowledge check; Lesson / Reading; Lesson / Video",
-     "file": "Courses and learning",
-     "text": "Mark Complete and Continue on a lesson already done, where frame 10 draws Next Lesson; the header \"Lesson 1 of 20\" without \"· 9 done\".",
-     "journeys": [
-      "Lesson player",
-      "Knowledge check"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "The player in the light theme",
-     "frames": "Knowledge check / Results; Lesson / Knowledge check; Lesson / Reading; Lesson / Video, with captions and resume (light theme)",
-     "file": "Courses and learning",
-     "text": "visual: the player is always dark (.ia-on-dark), where frames 10, 12, 13 and 14 draw it light; seen on lesson-player/02-resume-course-from-the-course-page.png.",
-     "journeys": [
-      "Course page and enrolment",
-      "Lesson player",
-      "Knowledge check"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Practice exercise: meta line and problems",
-     "frames": "Practice exercise / A draft; Practice exercise / Sent; Practice exercise / To do; Practice exercise / What is missing",
-     "file": "Courses and learning",
-     "text": "The meta line \"Optional · about 30 min\" (frames \"Optional · Not reviewed · about about 1 h\"); a problem shows at its field only, without \"Fix the highlighted field to submit.\" (frame 23).",
-     "journeys": [
-      "Practice exercise"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "My Progress, nothing enrolled",
-     "frames": "My progress / Nothing to show yet",
-     "file": "Courses and learning",
-     "text": "Zero tiles, a \"Course completion\" card \"You haven't enrolled in any courses yet. Browse recommended courses to begin.\" and the whole Activity section (calendar, streaks, monthly breakdown); frame 26 draws \"No progress yet\" and \"Enroll in Inji 101 and complete your first lesson to see your progress, streak and …\".",
-     "journeys": [
-      "Find your academy"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Training and Certification path: breadcrumb",
-     "frames": "Certification / Training is the current step; Training complete, with the ask for feedback; Training missed / Rebooking declined; Training missed / Rebooking requested; Training missed / The request approved, a new batch to choose; Training / A batch chosen, its sessions listed; Training / A day cancelled by the Inji team and moved; Training / A session today; Training / Batch booked, every session, Can't make a day?; Training / Booked, six days ahead; Training / Booking cancelled by the Inji team; Training / No batch is open for booking yet; Training / Not open until the payment is approved; Training / Over, Attendance being confirmed; Training / The batches, and a full batch with Join Waitlist; Training / Waitlisted",
-     "file": "Training",
-     "text": "One back link Certification Path above the title; the frames draw the breadcrumb Home / Certification / Training.",
-     "journeys": [
-      "Course results",
-      "A batch from draft to closed booking",
-      "Booking a learner into a batch",
-      "Booking a training slot as a learner",
-      "Confirming attendance",
-      "Moving a booking and deciding rebooking requests",
-      "Cancelling a session",
-      "Cancelling and deleting a batch"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Training: About the session",
-     "frames": "Certification / Training is the current step; Training complete, with the ask for feedback; Training missed / Rebooking declined; Training missed / Rebooking requested; Training missed / The request approved, a new batch to choose; Training / A batch chosen, its sessions listed; Training / A day cancelled by the Inji team and moved; Training / A session today; Training / Batch booked, every session, Can't make a day?; Training / Booked, six days ahead; Training / Booking cancelled by the Inji team; Training / No batch is open for booking yet; Training / Not open until the payment is approved; Training / Over, Attendance being confirmed; Training / The batches, and a full batch with Join Waitlist; Training / Waitlisted",
-     "file": "Training",
-     "text": "The header line \"Live, instructor-led and online. Each session lasts …\" and the About the session card (How often, Duration, Format, Where, Time zone, \"If you miss your session you can request rebooking …\"); the frames draw neither.",
-     "journeys": [
-      "Course results",
-      "A batch from draft to closed booking",
-      "Booking a learner into a batch",
-      "Booking a training slot as a learner",
-      "Confirming attendance",
-      "Moving a booking and deciding rebooking requests",
-      "Cancelling a session",
-      "Cancelling and deleting a batch"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Training: choosing a batch",
-     "frames": "Training missed / The request approved, a new batch to choose; Training / A batch chosen, its sessions listed; Training / Booking cancelled by the Inji team; Training / The batches, and a full batch with Join Waitlist; Training / Waitlisted",
-     "file": "Training",
-     "text": "Day chips (\"Choose a day\", \"Choose the training day that suits you\"), then that day's slots (\"Slots on …\", one card per slot with its dates, sessions, mode and seats, \"Choose a time to continue\"); a chosen slot lists \"Sessions of …\" with \"Session N of M · …\". The frames draw one table of every open batch by month (Batch, Dates, Daily time, Trainer, Seats; \"Batches open for booking\", \"A new batch starts about every two months …\", Join Waitlist in a full batch's row, \"Choose a batch to continue\") and, for a chosen batch, \"The days of this batch\" with \"Day N · …\" and \"Upcoming\".",
-     "journeys": [
-      "A batch from draft to closed booking",
-      "Booking a training slot as a learner",
-      "Moving a booking and deciding rebooking requests",
-      "Cancelling and deleting a batch"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Training: the booking",
-     "frames": "Training / A day cancelled by the Inji team and moved; Training / A session today; Training / Batch booked, every session, Can't make a day?; Training / Booked, six days ahead",
-     "file": "Training",
-     "text": "The booking card lists Course, Date, Duration, Format, Where and Sessions (\"Session N of M · …\"), Copy booking reference, \"In N days\", \"Before your training\" (keep the time free, join from a quiet place, add the session to your calendar) and \"Can't make this session?\" (\"You can't change a booked slot here. Contact support before the session or request a rebooking if you miss it.\", \"If you miss this session you have N rebooking requests left.\"). The frames draw \"Your booking\" (Batch, Dates, Time each day, Where, Trainer, Booking reference, Booked on), \"Day by day\" with \"N of 5 days attended\" and each day's mark, and \"Can't make a day?\" with the make-up day rule.",
-     "journeys": [
-      "Booking a learner into a batch",
-      "Booking a training slot as a learner",
-      "Moving a booking and deciding rebooking requests",
-      "Cancelling a session"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Training, locked until the payment is approved",
-     "frames": "Training / Not open until the payment is approved",
-     "file": "Training",
-     "text": "\"Training slots open after you complete a free course and pay the certification fee.\" though the course is complete (frame \"Booking a batch unlocks after your payment is approved.\"); chip \"Locked\" (frame \"Not open yet\"); the path summary under the card (Course Completed, Payment Not Paid, Assessment, Certificate), which the frame does not draw."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Training, no batch open",
-     "frames": "Training / No batch is open for booking yet",
-     "file": "Training",
-     "text": "The slot chooser stays, with \"There are no training slots yet. Check back later.\"; the frame draws one card \"No training batches are open yet\" with \"There are no training batches open right now. The Inji team adds new batches, and we'll notify you in the app when one opens.\" and Contact Support.",
-     "journeys": [
-      "A batch from draft to closed booking"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Training, waitlisted",
-     "frames": "Training / Waitlisted",
-     "file": "Training",
-     "text": "A waiting card \"You are on the waiting list\" (\"… place N. We will tell you if a seat frees up before the first session.\") with the booking reference and Copy booking reference, Course, Sessions and Leave the Waiting List; the slots are gone. The frame keeps the batch table under \"You are on a waitlist\" (\"On the waitlist of …: position 3 of 3.\", \"A seat that comes free goes to the first person waiting …\", Leave Waitlist)."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Training, booked",
-     "frames": "Training / Batch booked, every session, Can't make a day?; Training / Booked, six days ahead",
-     "file": "Training",
-     "text": "Title \"Training booked\" with the course and \"Your training slot is booked for …\" (frames \"Keep these dates free\", \"Your seat is booked in the batch that starts on …\"); chip \"Booked\" (frames \"Batch booked\"). Frame 06 (just booked) and frame 10 (a later visit) draw the same page.",
-     "journeys": [
-      "Booking a learner into a batch",
-      "Booking a training slot as a learner",
-      "Moving a booking and deciding rebooking requests"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Training, a session today",
-     "frames": "Training / A session today",
-     "file": "Training",
-     "text": "Title \"Your training is today\" with the course and \"Your training slot is booked for …\" (frame \"Your seat is booked in the batch that starts on …\"); chip \"Booked\" (frame \"Batch booked\"). No Joining details (\"Joining link\", \"Join a few minutes early …\") and no Join Session: they show once the trainer starts the session (D6), which the captured one had not."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Training, a session cancelled by the academy",
-     "frames": "Training / A day cancelled by the Inji team and moved",
-     "file": "Training",
-     "text": "The cancelled session stays in Sessions, struck through, with \"Cancelled\" and the reason; the title stays \"Training booked\" with \"Your training slot is booked for …\" (frame \"Training in progress\"); no Joining details.",
-     "journeys": [
-      "Cancelling a session"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Training, over, attendance being confirmed",
-     "frames": "Training / Over, Attendance being confirmed",
-     "file": "Training",
-     "text": "Title \"Attendance Verification Pending\" (frame \"We're confirming your attendance\") with \"Training attended on …\", \"No action is needed from you right now.\" and \"Updates will appear here and in your notifications.\"; chip \"Completed\" (frame \"Attendance being confirmed\"); a \"Your session\" card with Date and Sessions (frame \"Your training\": Batch, Dates, Time each day, each day \"Being confirmed\"); no \"Staff confirm within 2 working days.\" (the academy wrote no usual wait for attendance)."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Training complete",
-     "frames": "Training complete, with the ask for feedback",
-     "file": "Training",
-     "text": "Card \"Training complete\" with \"You have completed your training.\" and the booking history, each session Attended; the frame draws \"Attendance confirmed\" (Batch, Dates, Time each day, Attendance \"5 of 5 days attended\") and \"What comes next\" with View Assessment.",
-     "journeys": [
-      "Confirming attendance"
      ]
     },
     {
@@ -5526,17 +5143,7 @@
      "screen": "Training missed, rebooking requested",
      "frames": "Training missed / Rebooking requested",
      "file": "Training",
-     "text": "\"Request sent on …\" and the history line \"Request sent … · Waiting for a decision\"; a \"The session you missed\" card with Date, \"Did you attend? Tell support …\" and I Attended This Session (frame 19's I Attended a Day); \"No action is needed from you right now.\". No \"We're reviewing your rebooking request\" heading, \"Preferred batch: I'll choose after approval\" or \"The batch you were in\" with each day Not attended.",
-     "journeys": [
-      "Moving a booking and deciding rebooking requests"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Training missed, the request approved",
-     "frames": "Training missed / The request approved, a new batch to choose",
-     "file": "Training",
-     "text": "\"Your rebooking request is approved. Please choose a new training slot.\" (frame \"… Book another batch.\"); the history lists the missed booking and every request (\"Request sent … · Not approved … Reason\", \"… Approved … · Counts as rebooking request N of M\"); no \"Training missed\" chip on the history.",
+     "text": "The card's title is \"Rebooking Requested\", with \"With the Team\", \"No action is needed from you right now.\", \"Updates will appear here and in your notifications.\" and View Certification Path; the frame's is \"We're reviewing your rebooking request\", with none of these. No \"Preferred batch: I'll choose after approval\": a request holds a reason only.",
      "journeys": [
       "Moving a booking and deciding rebooking requests"
      ]
@@ -5546,79 +5153,24 @@
      "screen": "Training missed, rebooking declined",
      "frames": "Training missed / Rebooking declined",
      "file": "Training",
-     "text": "Title \"Rebooking Not Approved\" with \"Your rebooking request couldn't be approved. Reason: … Please contact support.\" (frame \"Rebooking declined\", \"We could not approve your rebooking request. Reason: … If your situation has changed …\" and \"You act next: …\"); a \"The session you missed\" card with I Attended This Session; no \"Preferred batch\" or \"The batch you were in\".",
+     "text": "Title \"Rebooking Not Approved\" with \"Your rebooking request couldn't be approved. Reason: … Please contact support.\"; the frame draws \"Rebooking declined\", \"We could not approve your rebooking request. Reason: … If your situation has changed, you can send a new request, or contact the academy for help.\" and \"You act next: …\". No \"Preferred batch\".",
      "journeys": [
       "Moving a booking and deciding rebooking requests"
      ]
     },
     {
      "app": "Learner app",
-     "screen": "Training, booking cancelled by the academy",
-     "frames": "Training / Booking cancelled by the Inji team",
+     "screen": "Training missed, and no requests left",
+     "frames": "Training / Training missed; Training / Back at payment, both requests used",
      "file": "Training",
-     "text": "\"Your training on … has been cancelled by the admin. Reason: …\" with \"We apologise for the inconvenience.\" and \"Remember to remove the cancelled session from your calendar.\" (frame \"Your batch of … has been cancelled by the academy. We are sorry for the change of plan. … Your payment stays approved …\"); the history reads \"Does not count towards your rebooking request\" (frame \"… your 2 requests\") with no \"Booking cancelled\" chip.",
-     "journeys": [
-      "Cancelling and deleting a batch"
-     ]
+     "text": "Title \"Training Missed\" (frame 19 \"Ask for a new batch\"), with no \"You act next: request a rebooking and give the reason. …\". With every request used, \"No Rebooking Requests Left\" and \"You've used both rebooking requests. Please contact support to continue.\" with Contact Support, while the Payment page already asks for the fee again (\"Your earlier payment no longer counts: …\"); frame 23 draws \"Both rebooking requests are used\", \"You act next: pay the fee again and send proof. …\" and Pay Again. visual: read beside the frames' texts, no capture yet."
     },
     {
      "app": "Learner app",
-     "screen": "Certification path, training the current step",
-     "frames": "Certification / Training is the current step",
-     "file": "Training",
-     "text": "The training step reads as the learner stands (the captured learner's session had ended: \"Thanks for attending …\", \"Training completed\", chip \"Locked\" on the later steps), with \"What certification involves\" (Attend one live online training session, Submit the assessment, N days to submit, Receive your certificate) and the history's waiting-list lines; the frame draws \"Batch booked\" with \"Your seat is booked …\", the batch and its booking reference, Add to Calendar, \"Not open yet\" on the later steps and \"How does this work?\".",
-     "journeys": [
-      "Course results"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Assessment: the academy's usual waits",
-     "frames": "Assessment / Assessment approved; Assessment / Assessment open, the brief and the form; Assessment / Assessment rejected, no attempt left; Assessment / Assessment submitted; Assessment / Changes requested, with the reviewer's comment; Assessment / Deadline missed; Assessment / Not open until attendance is confirmed; Assessment / Rejected, the second attempt is open; Assessment / The request for more time; Assessment / What the form still needs",
+     "screen": "Assessment: the submitted repository link",
+     "frames": "Assessment / Assessment submitted; Assessment / Assessment approved",
      "file": "Assessment and certificate",
-     "text": "No \"Staff confirm within 2 working days.\" while attendance is confirmed, no \"Usual wait: 5 working days\" under review and no \"The Inji team reviews your work within 5 working days.\" in the brief: the Assessment page reads none of the academy's usual waits (usualWait serves the payment only).",
-     "journeys": [
-      "The Assessment page",
-      "Reviewing assessments",
-      "Assessment exceptions",
-      "Issuing and checking certificates"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Certificate issued: the certificate card",
-     "frames": "Assessment / Assessment approved; Certificate / Certificate being prepared (spec 9.7); Certificate / Certificate issued, Download Certificate; Certificate / Certificate revoked; Certificate / Issued again with a new number; Certificate / None yet",
-     "file": "Assessment and certificate",
-     "text": "No Verifiable credential card (\"Coming soon\", \"Later, your certificate will also be issued as a verifiable credential with Inji Certify …\") and no \"Credential ID: Not issued yet\"; the number is labelled \"Credential ID\" (frames \"Certificate number\"); the certificate has no \"Inji certificate\" eyebrow.",
-     "journeys": [
-      "Certificates (none yet)",
-      "Issuing and checking certificates",
-      "Looking after an issued certificate"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Assessment, not open until attendance is confirmed",
-     "frames": "Assessment / Not open until attendance is confirmed",
-     "file": "Assessment and certificate",
-     "text": "Title \"Attendance Verification Pending\" (frame \"We're confirming your attendance\"), chip \"Opening soon\" (frame \"Not open yet\") and \"Step 4 of 5: Assessment\" (frame \"Step 3 of 5: Training\"); \"What the assessment asks for\" adds \"One file, PDF or ZIP, up to 25 MB, and/or a repository link\"."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Assessment open",
-     "frames": "Assessment / Assessment open, the brief and the form; Assessment / What the form still needs",
-     "file": "Assessment and certificate",
-     "text": "Title \"Assessment unlocked\" with \"Your attendance is confirmed. Submit your assessment by …\" and \"Opening the assessment doesn't start a timer …\" (frame \"Your attendance is confirmed and your assessment is now open.\"); Remove … beside a chosen file.",
-     "journeys": [
-      "The Assessment page"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Assessment submitted",
-     "frames": "Assessment / Assessment submitted",
-     "file": "Assessment and certificate",
-     "text": "Title \"Under Review\" with \"After the review your assessment is either approved, or you receive feedback and can resubmit.\", \"No action is needed from you right now.\" and \"Updates will appear here and in your notifications.\"; the frame draws \"Assessment submitted\" and \"We're reviewing your work\".",
+     "text": "The repository link in What you submitted is plain text; the frames draw a link. visual: seen beside the frames by the builder.",
      "journeys": [
       "The Assessment page",
       "Reviewing assessments",
@@ -5627,245 +5179,27 @@
     },
     {
      "app": "Learner app",
-     "screen": "Assessment, changes requested",
-     "frames": "Assessment / Changes requested, with the reviewer's comment",
-     "file": "Assessment and certificate",
-     "text": "\"Your assessment needs changes. Feedback:\" with \"Please resubmit by …\" and \"Feedback given on … by the reviewer\"; the frame draws \"Changes requested\", \"Update your work and submit it again\", \"The reviewer asks for some changes before your assessment can be approved.\", \"Make the changes and submit again by …. This stays the same attempt.\" and \"Due · …\"; Remove … beside the uploaded file.",
-     "journeys": [
-      "Reviewing assessments"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Assessment, rejected, the second attempt open",
-     "frames": "Assessment / Rejected, the second attempt is open",
-     "file": "Assessment and certificate",
-     "text": "\"Attempt 1 was not approved. Submit attempt 2 by ….\" with \"Opening the assessment doesn't start a timer …\"; the frame draws \"Your last attempt was rejected. Attempt 2 is open.\" and \"Reason: … Read it before you submit again: a rejected attempt is used up and this is your last.\"",
-     "journeys": [
-      "Reviewing assessments",
-      "Assessment exceptions"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Assessment rejected, no attempt left",
-     "frames": "Assessment / Assessment rejected, no attempt left",
-     "file": "Assessment and certificate",
-     "text": "Title \"Assessment not approved\" with \"Every attempt is used. Contact support to ask what you can do next.\" and no Contact Support; the frame draws \"Your assessment was rejected\", \"Your last attempt was rejected and every attempt is used, so the result is final …\", \"You act next: contact the academy … Our team can grant another attempt as an exception.\" and Contact Support.",
-     "journeys": [
-      "Assessment exceptions"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Assessment approved",
-     "frames": "Assessment / Assessment approved",
-     "file": "Assessment and certificate",
-     "text": "Chip \"Done\" and no heading \"Assessment approved\"; the frame draws \"Assessment approved\" above \"Your certificate is ready\".",
-     "journeys": [
-      "Issuing and checking certificates"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Certificates, none yet and being prepared",
-     "frames": "Certificate / Certificate being prepared (spec 9.7); Certificate / None yet",
-     "file": "Assessment and certificate",
-     "text": "Before the certificate: \"Your certificate is issued after your assessment is approved.\" with \"N days left\" and chip \"Locked\", then \"Your certificate is issued next. You'll be notified when it's ready.\" with chip \"Being issued\"; no certificate preview (\"This certifies that …\"). The frames draw \"Your certificate is locked\" with \"No certificates yet. …\", \"Current step: Assessment, Assessment open\" and Start Assessment, then \"We're preparing your certificate\" with \"Your assessment is approved. The Inji team is preparing your certificate. It is usually issued within 2 days …\", each with the preview under \"Certification path for …\".",
-     "journeys": [
-      "Certificates (none yet)"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Certificate issued",
-     "frames": "Certificate / Certificate issued, Download Certificate; Certificate / Issued again with a new number",
-     "file": "Assessment and certificate",
-     "text": "No status heading \"Certificate issued\" over the certificate, and frame 21's section label \"Certification\".",
-     "journeys": [
-      "Issuing and checking certificates",
-      "Looking after an issued certificate"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Certificate revoked",
-     "frames": "Certificate / Certificate revoked",
-     "file": "Assessment and certificate",
-     "text": "\"This certificate was revoked\" with the whole certificate below it (This certifies that, Issued on, Valid until); the frame draws \"This certificate has been revoked\", the reason, the number and \"It is no longer valid, so it cannot be downloaded or shared. You act next: contact the academy if you believe this is a mistake.\" with no certificate.",
-     "journeys": [
-      "Looking after an issued certificate"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Certification path, every step done",
-     "frames": "Certification / Every step done",
-     "file": "Assessment and certificate",
-     "text": "\"Congratulations! Your assessment is approved and your certificate is ready.\" (frame \"… has been issued. Download it as a PDF.\"); every step and history line in the app's words (Training booked, Training completed, Attendance confirmed …, Assessment open, under review, changes needed, resubmitted); \"What certification involves\" (Attend one live online training session, Submit the assessment, N days to submit, Receive your certificate); no \"How does this work?\"."
+     "screen": "Learn shell: the name of the Certification page",
+     "frames": "(shell)",
+     "file": "Certification payment",
+     "text": "visual: the sidebar's item reads \"Certification Path\"; the frames write \"Certification\", which is now also the page's title."
     },
     {
      "app": "Learner app",
      "screen": "Certification path, not open: the Course step",
      "frames": "Certification / Not open until the course is completed",
      "file": "Certification payment",
-     "text": "The Course step of a learner part way through reads \"In Progress\" with the course name and Resume Course; frame 01 draws \"Course in progress\" with \"Continue where you left off: …, Module 3: …. You're 45% done.\"."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Payment: what the proof form still needs",
-     "frames": "Payment / What the proof form still needs",
-     "file": "Certification payment",
-     "text": "Each field's own message (\"Choose how you paid.\", \"Enter the date of the payment.\", \"Send a PDF, JPG or PNG file.\") with the refused file and Choose Another File; frame 09 draws \"Enter the payment reference, at least 4 characters.\", \"Attach the proof of your payment.\" and \"Check the fields marked above, then send again.\".",
-     "journeys": [
-      "Paying the certification fee"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Payment, proof sent and pending",
-     "frames": "Payment / Proof just sent; Payment / Pending payment approval",
-     "file": "Certification payment",
-     "text": "\"Payment Verification Pending\" with \"Your payment is being verified by our team. We'll notify you in the app once it's confirmed.\", \"Payment details received on …\", \"No action is needed from you right now.\" and \"Updates will appear here and in your notifications.\"; Where your payment is reads \"Submitted …\", \"Being verified by the team\" and \"Slot booking will unlock after your payment is confirmed.\"; just sent, \"We've received your payment details. Our team is verifying your payment.\". The frames draw \"We're checking your proof of payment\", \"Your payment is waiting for our team to check it. This usually takes 2 working days. …\", \"Proof of payment sent on …\", \"Waiting for the Inji team to check it\", \"Usual wait: 2 working days\" (the academy wrote no usual wait) and \"Booking a batch unlocks after your payment is approved.\".",
-     "journeys": [
-      "Paying the certification fee",
-      "Editing and rejecting a payment"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Payment approved",
-     "frames": "Payment / Payment approved",
-     "file": "Certification payment",
-     "text": "Status \"Confirmed\" with \"Done\" and \"Your payment has been confirmed.\"; frame 13 draws \"Payment approved\" and \"Your payment is approved.\".",
-     "journeys": [
-      "Approving a payment, and adding one"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Payment details: Submitted on",
-     "frames": "Payment / Proof just sent; Payment / Pending payment approval; Payment / Payment approved; Payment / Payment rejected, with the reason and the form again",
-     "file": "Certification payment",
-     "text": "\"Submitted on\" where the frames write \"Proof sent\".",
-     "journeys": [
-      "Paying the certification fee",
-      "Editing and rejecting a payment",
-      "Approving a payment, and adding one"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Payment, back at payment: the fee",
-     "frames": "Payment / Back at payment, a new proof",
-     "file": "Certification payment",
-     "text": "No fee card: frame 20 draws \"Awaiting payment\", \"Pay the certification fee\", \"Inji 101: … certification\" and Total, as every page with nothing paid."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Payment: the proof form's layout",
-     "frames": "Payment / The proof of payment form; Payment / What the proof form still needs; Payment / Payment rejected, with the reason and the form again",
-     "file": "Certification payment",
-     "text": "visual: the fields run Payment date and Payment method, Transaction ID, Payment reference, Payer name (empty), then the proof as a Choose File button; the frames draw Payment reference, Amount paid and Payment date, Payment method and Transaction ID, Payer name filled with the learner's name, a drop zone for the proof, and How to pay as its own orange card above the form. Seen on capture-payment-page-as-payment-not-paid/02-payment-page.png against frame 08.",
-     "journeys": [
-      "Paying the certification fee",
-      "Editing and rejecting a payment"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Payment: the payment reference is optional",
-     "frames": "Payment / The proof of payment form; Payment / What the proof form still needs; Payment / Payment rejected, with the reason and the form again",
-     "file": "Certification payment",
-     "text": "The proof form's Payment reference is optional; frames 08, 09 and 14 draw \"Payment reference (required)\". The learner payment API keeps it optional, and the form can still refuse to send without one.",
-     "journeys": [
-      "Paying the certification fee",
-      "Editing and rejecting a payment"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Profile, Notifications, Help and support: breadcrumb",
-     "frames": "Profile / Overview; Profile / Details; Profile / Details, not complete yet; Profile / Payments; Profile / Payments, none yet; Notifications; Notifications / Certificate messages; Notifications / None yet; Help and support / A help request; Help and support / What the form still needs; Help and support / The requests sent",
-     "file": "Profile, notifications and support",
-     "text": "No breadcrumb; the frames draw \"Home / Profile\", \"Home / Notifications\" or \"Home / Help and support\" above the heading.",
-     "journeys": [
-      "Onboarding questions",
-      "Course page and enrolment",
-      "Notifications",
-      "Profile",
-      "Help and Support"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Profile: header",
-     "frames": "Profile / Overview; Profile / Details; Profile / Details, not complete yet; Profile / Payments; Profile / Payments, none yet",
-     "file": "Profile, notifications and support",
-     "text": "A lead \"Your details, your achievements and how the portal works for you.\"; \"Your profile is 20% complete. Add your details to personalize your learning.\" (frame \"Add your details to personalize your learning.\"); the completion block with Complete Profile on every tab, where only the Overview frame draws it.",
-     "journeys": [
-      "Onboarding questions",
-      "Profile"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Profile › Details: Add and Edit",
-     "frames": "Profile / Details; Profile / Details, not complete yet",
-     "file": "Profile, notifications and support",
-     "text": "An Experience and topics card with nothing added offers Edit (frame Add). Cards with something added say Edit, which the frames draw for no card.",
-     "journeys": [
-      "Onboarding questions",
-      "Profile"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Profile › Overview: achievements not reached",
-     "frames": "Profile / Overview",
-     "file": "Profile, notifications and support",
-     "text": "\"Locked\"; the frame says \"Not open yet\".",
-     "journeys": [
-      "Profile"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "Notifications: groups",
-     "frames": "Notifications; Notifications / Certificate messages",
-     "file": "Profile, notifications and support",
-     "text": "Only \"Today\" heads a group; the frames group older messages under \"Last 7 days\" and \"Earlier\".",
-     "journeys": [
-      "Course page and enrolment",
-      "Notifications"
-     ]
+     "text": "The box ends after the course name; frame 01 goes on with \"Module 3: Credential formats and data models. You're 45% done.\"."
     },
     {
      "app": "Learner app",
      "screen": "Notifications: the words of a message",
      "frames": "Notifications; Notifications / Certificate messages",
      "file": "Profile, notifications and support",
-     "text": "Messages the frames draw read otherwise: \"… your certificate is ready.\" (frame \"… has been issued. Download it as a PDF.\"), the reissued and payment-received messages, \"Your attendance is confirmed. Submit your assessment by …\" (frame \"… and your assessment is now open.\"), \"Your training slot is booked for …\" (frame \"Your seat is booked in the batch …\").",
+     "text": "The renewal reminder reads \"Your certificate … is valid until …. Contact the academy to renew it before then.\"; the frame says \"Renewal is free: ask the academy before that day and your certificate keeps its number.\"",
      "journeys": [
       "Course page and enrolment",
       "Notifications"
-     ]
-    },
-    {
-     "app": "Learner app",
-     "screen": "The bell",
-     "frames": "The bell / The latest notifications",
-     "file": "Profile, notifications and support",
-     "text": "Not built: the bell is a link to Notifications, with no panel of the latest notifications, so no page carries this key."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Help and support: the form's words",
-     "frames": "Help and support / A help request; Help and support / What the form still needs",
-     "file": "Profile, notifications and support",
-     "text": "\"Payment ID or booking reference\" (frame \"Payment reference or booking reference\"); no Subject placeholder \"For example: Question about my training batch\"; an empty form says \"Choose what you need help with.\" and \"Write your message.\" (frame \"Fix the highlighted field to send your message.\", \"Write your message, at least 20 characters.\").",
-     "journeys": [
-      "Help and Support"
      ]
     },
     {
@@ -5875,15 +5209,8 @@
      "file": "Profile, notifications and support",
      "text": "\"The support team has your request. … They will reply by email.\" (frame \"We reply by email within 2 working days.\"); \"Your message was sent. Send another message only if something has changed.\" with no topic kept (frame \"You already have an open request about this. …\" under Courses and Lessons).",
      "journeys": [
-      "Help and Support"
+      "Help and support"
      ]
-    },
-    {
-     "app": "Admin apps",
-     "screen": "Audit log › Export actions: Done",
-     "frames": "Audit log / Action: Approved / Export / Done",
-     "file": "Audit log",
-     "text": "Export actions is a download link: the file downloads and the page says nothing. Frame 08 draws a notice after the export, and the other admin exports (Reports, Learners, Learner progress, Needs your attention) say \"Exported {n} … to {file}.\". The page has no state for frame 08, so it has no tag."
     },
     {
      "app": "Admin apps",
@@ -5894,6 +5221,23 @@
      "journeys": [
       "Creating and editing a batch"
      ]
+    },
+    {
+     "app": "Admin apps",
+     "screen": "Sessions › List: More filters",
+     "frames": "Sessions / List / Today and later",
+     "file": "Batch creation",
+     "text": "No More filters beside Date, for a trainer or a mode. GET /sessions takes both (trainer_id, mode); the Sessions tab does not offer them.",
+     "journeys": [
+      "The Batches and Sessions lists"
+     ]
+    },
+    {
+     "app": "Admin apps",
+     "screen": "Trainer › Batches: Course filter",
+     "frames": "none (nearest Batches 38, Trainer / Batches / Own batches)",
+     "file": "Other",
+     "text": "No Course filter for a trainer. GET /batches/courses gives the courses of their own batches; the Batches list does not read it."
     },
     {
      "app": "Admin apps",
@@ -5910,22 +5254,17 @@
     },
     {
      "app": "Admin apps",
-     "screen": "Courses › Course page: sections open",
-     "frames": "Courses / Upload / In progress; Courses / Upload / Failed; Courses / Upload / Done; Courses / Course / Draft, ready; Courses / Course / Draft changes on an Active course",
-     "file": "Course creation",
-     "text": "The Content tab opens with every section open (Collapse All). The frames open one section and close the others, which read \"1 PDF · 1 DOCX\" (Expand All).",
-     "journeys": [
-      "A course's Content tab",
-      "Making a course Active",
-      "Preview as a learner"
-     ]
-    },
-    {
-     "app": "Admin apps",
      "screen": "Courses › Captions: Captions File button",
      "frames": "Courses / Captions / Dialog",
      "file": "Course creation",
      "text": "The file button reads \"Choose a File\" but is named \"Captions File\", so its name does not hold its words (WCAG 2.5.3, label in name). The frame draws \"Choose a File\"."
+    },
+    {
+     "app": "Admin apps",
+     "screen": "Certificates › Certificate PDF, Indian scripts",
+     "frames": "none (nearest Cert 43, Template / Design)",
+     "file": "Other",
+     "text": "A learner whose name is in an Indian script gets no certificate: \"The certificate cannot print the name “…”. It prints Latin, Greek and Cyrillic letters. Ask the learner to write their name in one of these in their Profile, then try again.\""
     },
     {
      "app": "Admin apps",
@@ -5936,37 +5275,10 @@
     },
     {
      "app": "Admin apps",
-     "screen": "Settings › Services, Email row text",
-     "frames": "Settings 30",
-     "file": "Settings",
-     "text": "\"Every message of the flow is sent to the learner by email.\" matches the frame, but attendance changes and submit receipts are in-app only. Left open by the Settings unit: it needs the designer's wording or a decision to send those emails."
-    },
-    {
-     "app": "Admin apps",
      "screen": "Trainer's areas",
      "frames": "Settings 12, 17 (role text)",
      "file": "Settings",
      "text": "A trainer gets Home, Batches, Courses (\"See the courses of your batches\") and Access tokens; the frames' role text says \"Trainer: The Batches page only, with the batches assigned to them.\" Left open by the Settings unit: following it removes Home, Courses and Access tokens from trainers, a change to their access rules (Appendix A4, journey F2) that needs a decision first. Until then the Change role card describes what a trainer can do today."
-    },
-    {
-     "app": "Admin apps",
-     "screen": "Settings › Team: removing a trainer who still has batches",
-     "frames": "Team / Remove from team / Trainer with batches",
-     "file": "Settings",
-     "text": "The refusal shows inside the Remove question: its message (\"Give # batches another trainer first.\") over Cancel and Remove from team (chain/61-platform-academy-team.refused/02). Frame 25 draws its own dialog, \"… cannot be removed yet\", \"… is the trainer of # batches that are not over. Give those batches another trainer first.\", with Close.",
-     "journeys": [
-      "Admins and trainers"
-     ]
-    },
-    {
-     "app": "Admin apps",
-     "screen": "Learners › Invitations: default Status",
-     "frames": "Invitations / Cancel invitation / Cancelled; Invitations / Invited; Invitations / Resend invitation / Sent again; Invite learners / Import a file / Three invited; Invite learners / Two invitations sent",
-     "file": "Learners",
-     "text": "The tab opens on \"Status: All\" and lists accepted and cancelled invitations too (\"3 invitations\"). Frames 11, 13, 14, 16, 20 and 24 open on \"Status: Invited 5\" with a \"Status: Invited\" chip, Clear all and \"5 of 9 invitations\"; only frame 17, with no invitation at all, reads All.",
-     "journeys": [
-      "Invitations and the learner exports"
-     ]
     },
     {
      "app": "Admin apps",
@@ -6000,13 +5312,6 @@
     },
     {
      "app": "Admin apps",
-     "screen": "Learner progress › Loading",
-     "frames": "Learner progress / Loading",
-     "file": "Learner progress",
-     "text": "While the figures load the page shows one card of three grey bars (named \"Loading…\") under the Course filter. Frame 06 draws the four cards with their labels (\"Learners\", \"Every learner in the portal\", \"Seats booked\", …) and grey bars for the numbers."
-    },
-    {
-     "app": "Admin apps",
      "screen": "Learner progress › Certificates, Issued",
      "frames": "Certificates / Issued",
      "file": "Learner progress",
@@ -6021,50 +5326,14 @@
     },
     {
      "app": "Admin apps",
-     "screen": "Learner progress › No learners yet",
-     "frames": "Learner progress / No learners yet",
-     "file": "Learner progress",
-     "text": "With no learner, the page still shows the \"0 learners cannot continue\" card, its sentence and the Waiting for figures beside \"No learner has signed up yet. The numbers fill in as learners arrive.\". Frame 08 draws the stages and that sentence only."
-    },
-    {
-     "app": "Admin apps",
-     "screen": "Payments › Payment not found",
-     "frames": "Payment / Not found",
+     "screen": "Payment › after a decision",
+     "frames": "Payment / Just approved; Payment / Just rejected",
      "file": "Payments",
-     "text": "visual: the frame draws a back arrow before the heading \"Payments\" and the breadcrumb \"Home / Payments\" under it. The page shows the heading alone, and \"Back to Payments\" below the message. Seen in capture-platform-role-pages/02-payment-not-found."
-    },
-    {
-     "app": "Admin apps",
-     "screen": "Payments › To approve: rows",
-     "frames": "Payments / To approve; Payments / To approve / Rows selected; Payments / To approve / Just added; Payments / To approve / After an import; Payments / To approve / Just approved; Payments / Nothing to approve; Payments / Could not load; Payments / All payments; Payments / All payments / More filters; Payments / To approve / Row menu",
-     "file": "Payments",
-     "text": "No Waiting column (\"3 hours\", \"less than an hour\", \"Overdue: waiting 4 days\") and no Review button on each row. The row menu holds Review and Edit payment too (frame 02: Approve payment, Open learner, Reject payment).",
+     "text": "After an approval the page offers Open booking and Open next payment; frame 32 adds \"You can also book one for them.\" and draws Book a batch for this learner. After a rejection it offers Open next payment and the message ends \"… has been told the reason.\"; frame 43 draws no button and ends \"… and can resubmit.\"",
      "journeys": [
-      "Paying the certification fee",
-      "Approving a payment, and adding one",
-      "Exporting and importing payments"
-     ]
-    },
-    {
-     "app": "Admin apps",
-     "screen": "Payment › History: changed details",
-     "frames": "Payment / Pending, overdue, with proof; Payment / Pending, added by an admin; Payment / Pending, imported, same details as another; Payment / Submitted again, Attempt 2; Payment / Just approved; Payment / Approved, sent by the learner; Payment / Edit / Saved; Payment / Just rejected; Payment / Rejected",
-     "file": "Payments",
-     "text": "A History line names a changed field by its code: \"Changed: payer_given\".",
-     "journeys": [
-      "Paying the certification fee",
-      "Needs your attention",
       "Editing and rejecting a payment",
-      "Approving a payment, and adding one",
-      "A learner's profile"
+      "Approving a payment, and adding one"
      ]
-    },
-    {
-     "app": "Admin apps",
-     "screen": "Payments › Nothing found",
-     "frames": "Payments / Nothing found",
-     "file": "Payments",
-     "text": "The button that clears the filters reads Clear all (frame Clear filters)."
     },
     {
      "app": "Admin apps",
@@ -6075,13 +5344,6 @@
     }
    ],
    "Designer to confirm": [
-    {
-     "app": "Learner app",
-     "screen": "Account menu, desktop",
-     "frames": "v3Learner 045 vs 012 and others",
-     "file": "Learner",
-     "text": "The frames disagree: 045 ends the menu with Sign Out and has no Sign Out in the top bar; 012 and the other frames draw Sign Out in the top bar. The app keeps it in the top bar (menu: name, email, Profile, Payments)."
-    },
     {
      "app": "Learner app",
      "screen": "Notifications, phone",
@@ -6163,10 +5425,10 @@
     },
     {
      "app": "Learner app",
-     "screen": "Training booked › Before your training",
-     "frames": "v3Learner 089, 091",
+     "screen": "Profile › Overview, certified learner",
+     "frames": "v3Learner 123",
      "file": "Learner",
-     "text": "No fourth tip \"Look out for our reminders · We'll remind you in the app before your session, including on the morning of your session.\" Nothing sends training reminders yet: the training_reminder notification has no emitter."
+     "text": "The completed course row reads \"20 lessons\"; the frame adds \"about 4 h\"."
     },
     {
      "app": "Learner app",
@@ -6180,22 +5442,14 @@
      "screen": "Signed out: how to sign in",
      "frames": "Sign out / Signed out at once",
      "file": "Sign-in and learner dashboard",
-     "text": "Email and password with Forgot Your Password?; the frame draws Google, Microsoft, LinkedIn and a code by email, no password, and a footnote on what the providers share."
-    },
-    {
-     "app": "Learner app",
-     "screen": "Sign in: a password, not providers or a code",
-     "frames": "Sign in / Three providers, or a code by email; Sign in / No address entered",
-     "file": "Sign-in and learner dashboard",
-     "text": "Email and password with Show password and Forgot Your Password?, the lead \"Welcome back. Pick up your course and certification path where you left off.\" and, with nothing typed, \"Enter your password.\"; the frames draw Continue with Google, Continue with Microsoft, Continue with LinkedIn, \"or\", the email field with \"We'll email you a 6-digit code. …\" and Email Me a Code, no password, and the footnote on what the providers share. The sign-in page carries frame 01's tag as the nearest frame.",
+     "text": "Email and password with Forgot Your Password?; the frame draws Google, Microsoft, LinkedIn and a code by email, no password, and a footnote on what the providers share.",
      "journeys": [
       "Find your academy",
       "Sign in and sign out",
       "Reset a forgotten password",
-      "The signed-in shell and Sign Out",
+      "The signed-in shell and Sign out",
       "Create an account",
       "Onboarding questions",
-      "Help for signed-out visitors",
       "Dashboard",
       "Browse courses",
       "My Courses",
@@ -6208,7 +5462,19 @@
       "Notifications",
       "Profile",
       "Certificates (none yet)",
-      "Playground",
+      "Playground"
+     ]
+    },
+    {
+     "app": "Learner app",
+     "screen": "Sign in: a password, not providers or a code",
+     "frames": "Sign in / Three providers, or a code by email; Sign in / No address entered",
+     "file": "Sign-in and learner dashboard",
+     "text": "Email and password with Show password and Forgot Your Password?, the lead \"Welcome back. Pick up your course and certification path where you left off.\" and, with nothing typed, \"Enter your password.\"; the frames draw Continue with Google, Continue with Microsoft, Continue with LinkedIn, \"or\", the email field with \"We'll email you a 6-digit code. …\" and Email Me a Code, no password, and the footnote on what the providers share. The sign-in page carries frame 01's tag as the nearest frame.",
+     "journeys": [
+      "Find your academy",
+      "Sign in and sign out",
+      "Help for signed-out visitors",
       "Status"
      ]
     },
@@ -6219,7 +5485,8 @@
      "file": "Sign-in and learner dashboard",
      "text": "Password and Confirm password with Show password, and \"This password doesn't meet the rule yet.\" on an empty form; no Sign Up with Google, Sign Up with Microsoft or Sign Up with LinkedIn and no \"or\".",
      "journeys": [
-      "Create an account"
+      "Create an account",
+      "Signing up from an invitation"
      ]
     },
     {
@@ -6252,6 +5519,13 @@
      "frames": "Course completed; Course completed / Feedback sent",
      "file": "Courses and learning",
      "text": "\"How was the course?\", \"Tell us what worked and what did not…\" and Give Feedback (frame 28), and frame 29 Feedback sent: there is no course feedback API."
+    },
+    {
+     "app": "Learner app",
+     "screen": "Training, waitlisted",
+     "frames": "Training / Waitlisted",
+     "file": "Training",
+     "text": "\"On the waitlist of …: position 2.\"; the frame adds how many wait (\"position 3 of 3.\")."
     },
     {
      "app": "Learner app",
@@ -6292,11 +5566,21 @@
      "screen": "Assessment: Request More Time before the deadline",
      "frames": "Assessment / Assessment open, the brief and the form; Assessment / Changes requested, with the reviewer's comment; Assessment / More time asked for before the deadline (spec 9.6); Assessment / Rejected, the second attempt is open; Assessment / What the form still needs",
      "file": "Assessment and certificate",
-     "text": "No Request More Time on an open, changes-needed or retried assessment, and \"If you miss the deadline, you can ask the team for an extension.\"; frame 08 (more time asked for before the deadline) is not built. The learner API grants a request only once the deadline has passed (can_request_extension).",
+     "text": "No Request More Time on an open, changes-needed or retried assessment, and \"If you miss the deadline, you can ask the team for more time.\"; frame 08 (more time asked for before the deadline) is not built. The learner API grants a request only once the deadline has passed (can_request_extension).",
      "journeys": [
       "The Assessment page",
       "Reviewing assessments",
       "Assessment exceptions"
+     ]
+    },
+    {
+     "app": "Learner app",
+     "screen": "Certificates, none yet and being prepared",
+     "frames": "Certificate / Certificate being prepared (spec 9.7); Certificate / None yet",
+     "file": "Assessment and certificate",
+     "text": "\"Your assessment is approved. The Inji team is preparing your certificate. We'll tell you when it is ready.\"; frame 15 adds \"It is usually issued within 2 days\".",
+     "journeys": [
+      "Certificates (none yet)"
      ]
     },
     {
@@ -6338,7 +5622,10 @@
      "screen": "Profile › Settings: How we reach you",
      "frames": "Profile / Settings, no phone number yet; Profile / Settings, how we reach you, with a phone number",
      "file": "Profile, notifications and support",
-     "text": "Not built: no \"How we reach you\" card (status updates by email, SMS or WhatsApp, Add Phone Number)."
+     "text": "\"Status updates … always come in the app. We also send most of them by email.\" (frame \"… always come in the app and by email, so you never miss a decision.\"). No Email, SMS or WhatsApp row and no Add Phone Number.",
+     "journeys": [
+      "Profile"
+     ]
     },
     {
      "app": "Learner app",
@@ -6347,7 +5634,7 @@
      "file": "Profile, notifications and support",
      "text": "Not built: no \"What would you like to send?\" choice (Help request or Course feedback), so no page carries the Course feedback key.",
      "journeys": [
-      "Help and Support"
+      "Help and support"
      ]
     },
     {
@@ -6357,7 +5644,7 @@
      "file": "Profile, notifications and support",
      "text": "Not built: no \"Your requests\" list (\"No requests yet\", each request's reference, topic, status and link, View Your Requests).",
      "journeys": [
-      "Help and Support"
+      "Help and support"
      ]
     },
     {
@@ -6406,7 +5693,7 @@
      "journeys": [
       "A batch from draft to closed booking",
       "Booking a learner into a batch",
-      "Booking a training slot as a learner",
+      "Booking a training batch as a learner",
       "Confirming attendance",
       "A learner's profile",
       "Moving a booking and deciding rebooking requests"
@@ -6422,23 +5709,6 @@
       "Confirming attendance",
       "A learner's profile"
      ]
-    },
-    {
-     "app": "Admin apps",
-     "screen": "Sessions › List: More filters",
-     "frames": "Sessions / List / Today and later",
-     "file": "Batch creation",
-     "text": "No More filters beside Date. The sessions list (GET /sessions) filters only by date, status, search and course; what More filters holds (a trainer, a mode) needs a new filter on that route.",
-     "journeys": [
-      "The Batches and Sessions lists"
-     ]
-    },
-    {
-     "app": "Admin apps",
-     "screen": "Trainer › Batches: Course filter",
-     "frames": "none (nearest Batches 38, Trainer / Batches / Own batches)",
-     "file": "Other",
-     "text": "No Course filter for a trainer. Its choices come from GET /batches/options, which only staff who manage batches may read; a trainer needs the courses of their own batches from the API."
     },
     {
      "app": "Admin apps",
@@ -6459,6 +5729,7 @@
      "file": "Course creation",
      "text": "A PDF item has no \"· 14 pages\": uploads count the pages of PPTX and DOCX files only, so a PDF's page_count stays empty.",
      "journeys": [
+      "An academy's courses",
       "Making a course Active",
       "A learner's profile",
       "Deleting a course"
@@ -6516,7 +5787,7 @@
      "screen": "Payments › Refunds and credit notes",
      "frames": "Payments / Refunds / None yet; Payment / Approved, before the training starts; Payment / Refund / Dialog; Payment / Refund / Error; Payment / Refund / Part of the amount; Payment / Just partly refunded; Payments / Refunds / After a refund; Credit note / Partial refund; Payment / Approved, before the training starts, to refund in full; Payment / Refund / Whole amount before training; Payment / Just refunded, booking cancelled; Invoice / Credited in full; Payments / To approve; Payments / To approve / Rows selected; Payments / To approve / Just added; Payments / To approve / After an import; Payments / To approve / Just approved; Payments / Nothing to approve; Payments / Could not load; Payments / All payments; Payments / All payments / More filters; Payments / All payments / Status: Approved, part refunded included; Payments / All payments / Rejected; Payments / Nothing found; Payment / Just approved; Payment / Approved, sent by the learner",
      "file": "Payments",
-     "text": "Not built: no Refunds tab, Refund action or credit note. An approved payment shows no Refund, before or after the training starts; its fact reads \"Refund: None\" (frames \"Refunds: None\"), and the Approved card does not say \"also those refunded in part\".",
+     "text": "Not built: no Refunds tab, Refund action or credit note. An approved payment shows no Refund, before or after the training starts; its Refunds always reads \"None\", and the Approved card reads \"Checked and approved by an admin.\" (frames \"Approved, also those refunded in part.\").",
      "journeys": [
       "Paying the certification fee",
       "Editing and rejecting a payment",
@@ -6575,6 +5846,7 @@
      "file": "Sign-in and dashboard",
      "text": "visual: an academy admin lands on the academies list (/platform, their one academy); the file's flow goes from sign-in to Home (frame 16), and a trainer does land on Home. Seen in chain 10-platform-admins-add.first-sign-in/07 and 65-platform-admins-manage/12.",
      "journeys": [
+      "Academies and an academy's setup",
       "Add an admin, and their first sign-in",
       "The admin shell and an academy's Home",
       "Managing admins"
@@ -6587,6 +5859,7 @@
      "file": "Course creation",
      "text": "No Settings tab (Content and Details only), so no Assessment, Quizzes in SCORM Packages, Player, Badge and Certificate or Award Rule settings and no Edit Speaker dialog. (The Verifiable Credential switch on it is LATER 11.) The draft course frames 26–28 of NYA also draw a History tab.",
      "journeys": [
+      "An academy's courses",
       "Courses list: Add Category and Add Course",
       "A course's Details tab",
       "A course's Content tab",
@@ -6603,6 +5876,7 @@
      "file": "Course creation",
      "text": "No SCORM: no SCORM Modules area (list, package page, upload, delete), no SCORM package preview, no \"Or a package from SCORM Modules (optional)\" in Add Content and no ZIP among its accepted types, no SCORM Package items (\"All 8 chapters\") and no \"This stays\" for a package in the delete preview.",
      "journeys": [
+      "An academy's courses",
       "A course's Content tab",
       "Making a course Active",
       "Preview as a learner",
@@ -6617,6 +5891,7 @@
      "file": "Settings",
      "text": "An extra outlined \"Academy setup\" link at the top right; email, logos, sign-in page, support and legal stay on the academy page.",
      "journeys": [
+      "Academies and an academy's setup",
       "Admins and trainers",
       "Settings: Rules and How to pay"
      ]
@@ -6667,10 +5942,10 @@
    ]
   },
   "settled": {
-   "Decided on purpose": 147,
-   "Not drawn in the design": 221
+   "Decided on purpose": 168,
+   "Not drawn in the design": 231
   },
-  "fixed": 237,
+  "fixed": 392,
   "linked": true,
   "held": [
    {
@@ -6691,114 +5966,6 @@
    {
     "group": "To be fixed",
     "app": "Learner app",
-    "file": "Learner"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Learner"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Learner"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Learner"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Learner"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Sign-in and learner dashboard",
-    "journeys": [
-     "Sign in and sign out",
-     "Reset a forgotten password",
-     "The signed-in shell and Sign Out",
-     "Create an account",
-     "Onboarding questions",
-     "Dashboard",
-     "Browse courses",
-     "Course page and enrolment",
-     "Knowledge check",
-     "Practice exercise",
-     "Course results",
-     "My Progress",
-     "Notifications",
-     "Profile",
-     "Certificates (none yet)",
-     "Playground",
-     "Status",
-     "Signing up from an invitation",
-     "A learner completes the certified course",
-     "Sending a new verification code to a learner",
-     "Looking after an issued certificate"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Sign-in and learner dashboard"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Sign-in and learner dashboard"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Sign-in and learner dashboard",
-    "journeys": [
-     "Onboarding questions"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Sign-in and learner dashboard",
-    "journeys": [
-     "Dashboard",
-     "Knowledge check",
-     "Practice exercise",
-     "Course results",
-     "My Progress",
-     "Notifications",
-     "Profile",
-     "Certificates (none yet)",
-     "Playground",
-     "Status"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Courses and learning"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Courses and learning",
-    "journeys": [
-     "Lesson player",
-     "Knowledge check",
-     "Practice exercise"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Courses and learning"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
     "file": "Courses and learning",
     "journeys": [
      "Lesson player",
@@ -6808,238 +5975,10 @@
    {
     "group": "To be fixed",
     "app": "Learner app",
-    "file": "Training"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
     "file": "Training",
     "journeys": [
-     "Course results",
-     "A batch from draft to closed booking",
-     "Booking a learner into a batch",
-     "Booking a training slot as a learner",
-     "Confirming attendance",
-     "Moving a booking and deciding rebooking requests",
-     "Cancelling a session",
-     "Cancelling and deleting a batch"
+     "Moving a booking and deciding rebooking requests"
     ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Training",
-    "journeys": [
-     "A batch from draft to closed booking",
-     "Booking a training slot as a learner",
-     "Moving a booking and deciding rebooking requests",
-     "Cancelling and deleting a batch"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Training",
-    "journeys": [
-     "A batch from draft to closed booking",
-     "Booking a learner into a batch",
-     "Booking a training slot as a learner",
-     "Confirming attendance",
-     "Moving a booking and deciding rebooking requests",
-     "Cancelling a session",
-     "Cancelling and deleting a batch"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Assessment and certificate"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Assessment and certificate",
-    "journeys": [
-     "Certificates (none yet)",
-     "The Assessment page",
-     "Reviewing assessments",
-     "Assessment exceptions",
-     "Issuing and checking certificates",
-     "Looking after an issued certificate"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Assessment and certificate",
-    "journeys": [
-     "Certificates (none yet)",
-     "The Assessment page",
-     "Reviewing assessments",
-     "Assessment exceptions",
-     "Issuing and checking certificates"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Assessment and certificate",
-    "journeys": [
-     "The Assessment page",
-     "Reviewing assessments",
-     "Assessment exceptions",
-     "Issuing and checking certificates"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Assessment and certificate",
-    "journeys": [
-     "The Assessment page",
-     "Reviewing assessments",
-     "Assessment exceptions",
-     "Issuing and checking certificates"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Assessment and certificate"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Assessment and certificate"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Certification payment"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Certification payment",
-    "journeys": [
-     "A learner completes the certified course",
-     "Paying the certification fee",
-     "Editing and rejecting a payment",
-     "Approving a payment, and adding one"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Certification payment",
-    "journeys": [
-     "A learner completes the certified course",
-     "Paying the certification fee",
-     "Editing and rejecting a payment",
-     "Approving a payment, and adding one"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Certification payment",
-    "journeys": [
-     "A learner completes the certified course",
-     "Paying the certification fee",
-     "Editing and rejecting a payment"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Certification payment",
-    "journeys": [
-     "A learner completes the certified course",
-     "Paying the certification fee"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Certification payment",
-    "journeys": [
-     "A learner completes the certified course",
-     "Paying the certification fee"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Certification payment",
-    "journeys": [
-     "Paying the certification fee",
-     "Editing and rejecting a payment"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Certification payment",
-    "journeys": [
-     "Approving a payment, and adding one"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Certification payment",
-    "journeys": [
-     "Editing and rejecting a payment"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Certification payment",
-    "journeys": [
-     "Paying the certification fee",
-     "Editing and rejecting a payment",
-     "Approving a payment, and adding one"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Certification payment",
-    "journeys": [
-     "A learner completes the certified course",
-     "Paying the certification fee",
-     "Editing and rejecting a payment",
-     "Approving a payment, and adding one"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Profile, notifications and support"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Profile, notifications and support",
-    "journeys": [
-     "Onboarding questions",
-     "Profile"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Profile, notifications and support",
-    "journeys": [
-     "Profile",
-     "Help and Support"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Learner app",
-    "file": "Profile, notifications and support"
    },
    {
     "group": "To be fixed",
@@ -7064,33 +6003,20 @@
    {
     "group": "To be fixed",
     "app": "Admin apps",
-    "file": "Other"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
-    "file": "Batch creation"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
-    "file": "Batch creation"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
     "file": "Batch creation",
     "journeys": [
-     "Running a session as the trainer",
-     "Confirming attendance",
-     "A learner's profile",
-     "Moving a booking and deciding rebooking requests"
+     "Booking a learner into a batch"
     ]
    },
    {
     "group": "To be fixed",
     "app": "Admin apps",
-    "file": "Other"
+    "file": "Batch creation"
+   },
+   {
+    "group": "To be fixed",
+    "app": "Admin apps",
+    "file": "Batch creation"
    },
    {
     "group": "To be fixed",
@@ -7139,56 +6065,9 @@
     "app": "Admin apps",
     "file": "Learners",
     "journeys": [
-     "Invitations and the learner exports",
      "Confirming attendance",
      "A learner's profile",
      "Blocking, archiving and restoring a learner"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
-    "file": "Learners",
-    "journeys": [
-     "Blocking, archiving and restoring a learner"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
-    "file": "Learners"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
-    "file": "Learners",
-    "journeys": [
-     "Confirming attendance",
-     "A learner's profile",
-     "Blocking, archiving and restoring a learner"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
-    "file": "Learners"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
-    "file": "Learners",
-    "journeys": [
-     "Invitations and the learner exports",
-     "The admin shell and an academy's Home",
-     "The Learners list and Learner progress"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
-    "file": "Learners",
-    "journeys": [
-     "Invitations and the learner exports"
     ]
    },
    {
@@ -7199,78 +6078,7 @@
    {
     "group": "To be fixed",
     "app": "Admin apps",
-    "file": "Learner progress",
-    "journeys": [
-     "The Batches and Sessions lists"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
-    "file": "Learner progress",
-    "journeys": [
-     "The Batches and Sessions lists",
-     "The Learners list and Learner progress"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
     "file": "Payments"
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
-    "file": "Payments",
-    "journeys": [
-     "Paying the certification fee",
-     "Needs your attention",
-     "Editing and rejecting a payment",
-     "Approving a payment, and adding one",
-     "Exporting and importing payments",
-     "A learner's profile"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
-    "file": "Payments",
-    "journeys": [
-     "Paying the certification fee",
-     "Editing and rejecting a payment",
-     "Approving a payment, and adding one",
-     "Exporting and importing payments"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
-    "file": "Payments",
-    "journeys": [
-     "Paying the certification fee",
-     "Needs your attention",
-     "Editing and rejecting a payment",
-     "Approving a payment, and adding one",
-     "A learner's profile"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
-    "file": "Payments",
-    "journeys": [
-     "Paying the certification fee",
-     "Needs your attention",
-     "Editing and rejecting a payment",
-     "Approving a payment, and adding one",
-     "Exporting and importing payments",
-     "A learner's profile"
-    ]
-   },
-   {
-    "group": "To be fixed",
-    "app": "Admin apps",
-    "file": "Learners"
    },
    {
     "group": "To be fixed",
@@ -7335,7 +6143,10 @@
    {
     "group": "Needs data or an API",
     "app": "Learner app",
-    "file": "Learner"
+    "file": "Profile, notifications and support",
+    "journeys": [
+     "Profile"
+    ]
    },
    {
     "group": "Needs data or an API",
@@ -7353,7 +6164,39 @@
     "app": "Learner app",
     "file": "Training",
     "journeys": [
+     "Cancelling a session"
+    ]
+   },
+   {
+    "group": "Needs data or an API",
+    "app": "Learner app",
+    "file": "Training",
+    "journeys": [
      "Moving a booking and deciding rebooking requests"
+    ]
+   },
+   {
+    "group": "Needs data or an API",
+    "app": "Learner app",
+    "file": "Training",
+    "journeys": [
+     "Cancelling and deleting a batch"
+    ]
+   },
+   {
+    "group": "Needs data or an API",
+    "app": "Learner app",
+    "file": "Training",
+    "journeys": [
+     "Course results"
+    ]
+   },
+   {
+    "group": "Needs data or an API",
+    "app": "Learner app",
+    "file": "Assessment and certificate",
+    "journeys": [
+     "Issuing and checking certificates"
     ]
    },
    {
@@ -7361,8 +6204,8 @@
     "app": "Learner app",
     "file": "Certification payment",
     "journeys": [
-     "Paying the certification fee",
-     "Editing and rejecting a payment"
+     "A learner completes the certified course",
+     "Paying the certification fee"
     ]
    },
    {
@@ -7393,23 +6236,10 @@
     "app": "Admin apps",
     "file": "Batch creation",
     "journeys": [
-     "Booking a learner into a batch"
-    ]
-   },
-   {
-    "group": "Needs data or an API",
-    "app": "Admin apps",
-    "file": "Batch creation",
-    "journeys": [
      "Booking a learner into a batch",
-     "Booking a training slot as a learner",
+     "Booking a training batch as a learner",
      "Moving a booking and deciding rebooking requests"
     ]
-   },
-   {
-    "group": "Needs data or an API",
-    "app": "Admin apps",
-    "file": "Batch creation"
    },
    {
     "group": "Needs data or an API",
@@ -7464,6 +6294,17 @@
     ]
    },
    {
+    "group": "Needs data or an API",
+    "app": "Admin apps",
+    "file": "Payments",
+    "journeys": [
+     "Paying the certification fee",
+     "Editing and rejecting a payment",
+     "Approving a payment, and adding one",
+     "Exporting and importing payments"
+    ]
+   },
+   {
     "group": "Planned for later",
     "app": "Learner app",
     "file": "Other"
@@ -7483,16 +6324,7 @@
     "app": "Learner app",
     "file": "Profile, notifications and support",
     "journeys": [
-     "Onboarding questions",
-     "Profile"
-    ]
-   },
-   {
-    "group": "Planned for later",
-    "app": "Learner app",
-    "file": "Profile, notifications and support",
-    "journeys": [
-     "Help and Support"
+     "Help and support"
     ]
    },
    {
@@ -7609,8 +6441,8 @@
    }
   ]
  },
- "updated": "2026-12-23",
- "updated_time": "15:49",
+ "updated": "2026-12-25",
+ "updated_time": "10:33",
  "pull_requests": {
   "days": {
    "2026-11-24": 2,
@@ -7642,12 +6474,14 @@
    "2026-12-20": 30,
    "2026-12-21": 25,
    "2026-12-22": 52,
-   "2026-12-23": 3
+   "2026-12-23": 3,
+   "2026-12-24": 6,
+   "2026-12-25": 1
   }
  },
  "ai_usage": {
-  "tokens": 14621015108,
-  "usd": 5279
+  "tokens": 15770376625,
+  "usd": 6050
  },
  "messages": {
   "days": {
@@ -7680,15 +6514,17 @@
    "2026-12-20": 191,
    "2026-12-21": 306,
    "2026-12-22": 138,
-   "2026-12-23": 63
+   "2026-12-23": 71,
+   "2026-12-24": 106,
+   "2026-12-25": 18
   },
-  "instructions": 1907,
-  "questions": 975,
-  "approvals": 494,
+  "instructions": 1984,
+  "questions": 1019,
+  "approvals": 505,
   "hours": [
-   106,
-   136
+   111,
+   142
   ]
  },
- "agents": 952
+ "agents": 1091
 }
